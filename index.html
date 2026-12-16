@@ -51,9 +51,10 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;font:14px/1.4 ui-mono
 #meta .mt{color:#ffb4a8;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:12px}
 #meta .mv{font-weight:600;font-size:14px}#meta .mc{opacity:.8}
 #meta .ms{margin-top:4px;padding-top:4px;border-top:1px solid rgba(255,255,255,.25);-webkit-line-clamp:3}
-#off{z-index:3;position:absolute;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:calc(100% - 90px);display:none;padding:7px 12px;border-radius:999px;
- background:rgba(0,0,0,.7);color:#fff;font:600 14px/1.2 system-ui;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:1px solid rgba(255,255,255,.35)}
-.player.hasoff #off{display:block}.player.hasoff #hint{bottom:calc(58px + env(safe-area-inset-bottom))}.player.hasoff #cap{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+#bl{z-index:3;position:absolute;left:12px;right:70px;bottom:calc(12px + env(safe-area-inset-bottom));display:none;gap:8px;flex-wrap:nowrap}
+#bl a{min-width:0;padding:7px 12px;border-radius:999px;background:rgba(0,0,0,.7);color:#fff;font:600 14px/1.2 system-ui;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:1px solid rgba(255,255,255,.35)}
+#full{flex:none}#off{display:none}.player.hasoff #off{display:block}
+.player.hasbl #bl{display:flex}.player.hasbl #hint{bottom:calc(58px + env(safe-area-inset-bottom))}.player.hasbl #cap{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
 li .st{border:0;background:transparent;color:var(--mut);font-size:18px;padding:0 6px 0 0;cursor:pointer;vertical-align:-1px}
 li .st.on{color:#e0a800}
 #stars{margin:14px 0 0;padding:10px 12px;border:1px solid color-mix(in srgb,var(--mut) 50%,transparent);border-radius:8px}
@@ -67,7 +68,7 @@ li .st.on{color:#e0a800}
 <p class="help">Short link: <code>#l=name</code> opens <code>lists/name.json</code> saved in this repo. Long link format: <code>#p1=ID~start~end~label|ID~start~end~label&amp;t=Title</code>, labels URL-encoded twice (the Clip Playlist format). An optional fifth field <code>~group</code> adds a group tag.</p></div>
 <div class="hasclips">
 <div class="player" id="box"><div id="yt"></div><div id="touch"></div>
- <div id="cap"></div><div id="prog"><div id="pfill"></div></div><div id="toast"></div><div id="meta"></div><a id="off" target="_blank" rel="noopener"></a>
+ <div id="cap"></div><div id="prog"><div id="pfill"></div></div><div id="toast"></div><div id="meta"></div><div id="bl"><a id="full" target="_blank" rel="noopener">▶ Full video</a><a id="off" target="_blank" rel="noopener"></a></div>
  <div class="ctl"><button id="star" aria-label="Star this clip">☆</button><button id="prev" aria-label="Previous clip">▲</button><button id="pp" aria-label="Play or pause">❚❚</button><button id="next" aria-label="Next clip">▼</button></div>
  <button id="fsb" aria-label="Full screen">⛶</button>
  <div id="hint">Press play to start</div></div>
@@ -138,7 +139,7 @@ function starLink(){const L=starred(),t=(H.title||document.title)+" (starred)";
  return location.origin+location.pathname+"#p1="+L.map(c=>`${c.v}~${c.s}~${c.e}~${e2(c.l)}`+(c.g?`~${e2(c.g)}`:"")).join("%7C")+"&t="+e2(t)}
 function starText(){const L=starred();
  return `${H.title||document.title}: ${L.length} starred clip${L.length===1?"":"s"}\n`+
-  L.map(c=>`${C.indexOf(c)+1}. ${c.g?"["+c.g+"] ":""}${c.l||c.v} (${c.t})${c.title&&c.title!==c.l?` · "${c.title}"`:""}${c.channel?` · ${c.channel}`:""}${c.term?` · search: ${c.term}`:""} https://youtu.be/${c.v}?t=${Math.floor(c.s)}`+(c.story?`\n   ${c.story}`:"")+(c.off?`\n   ${c.off.label}: ${c.off.url}`:"")).join("\n")+
+  L.map(c=>`${C.indexOf(c)+1}. ${c.g?"["+c.g+"] ":""}${c.l||c.v} (${c.t})${c.title&&c.title!==c.l?` · "${c.title}"`:""}${c.channel?` · ${c.channel}`:""}${c.term?` · search: ${c.term}`:""} https://youtu.be/${c.v}?t=${Math.floor(c.s)}`+`\n   Full video: https://www.youtube.com/watch?v=${c.v}`+(c.story?`\n   ${c.story}`:"")+(c.off?`\n   ${c.off.label}: ${c.off.url}`:"")).join("\n")+
   `\n\nPlay just these: ${starLink()}`}
 function drawStars(){const n=starred().length;
  $("star").classList.toggle("on",i>=0&&i<C.length&&STARS.has(cid(C[i])));$("star").textContent=$("star").classList.contains("on")?"★":"☆";
@@ -156,7 +157,8 @@ function caption(){if(i<0||i>=C.length)return;const c=C[i];$("cap").textContent=
  const s=document.createElement("small");s.textContent=c.t;b.appendChild(s);$("cap").appendChild(b)}
 function toast(t){$("toast").textContent=t;$("toast").classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>$("toast").classList.remove("show"),700)}
 function setPaused(v){paused=v;box.classList.toggle("paused",v);$("pp").textContent=v?"▶":"❚❚"}
-function offLink(){const c=i>=0&&i<C.length?C[i]:null,a=$("off");box.classList.toggle("hasoff",!!(c&&c.off));
+function offLink(){const c=i>=0&&i<C.length?C[i]:null,a=$("off");box.classList.toggle("hasoff",!!(c&&c.off));box.classList.toggle("hasbl",!!c);
+ if(c)$("full").href="https://www.youtube.com/watch?v="+c.v;
  if(c&&c.off){a.href=c.off.url;a.textContent="↗ "+c.off.label}else a.removeAttribute("href")}
 function meta(){const c=i>=0&&i<C.length?C[i]:null,m=$("meta"),on=!!(c&&(c.term||c.title||c.channel||c.story));box.classList.toggle("hasmeta",on);m.textContent="";if(!on)return;
  [["mt",c.term?"🔎 "+c.term:""],["mv",c.title||c.l||""],["mc",c.channel||""],["ms",c.story||""]].forEach(([k,t])=>{if(!t)return;const d=document.createElement("div");d.className=k;d.textContent=t;m.appendChild(d)})}
@@ -181,7 +183,7 @@ const stop=f=>e=>{e.stopPropagation();f()};
 $("fsb").onclick=stop(()=>isFs()?exitFs():enterFs());$("next").onclick=stop(next);$("prev").onclick=stop(prev);$("pp").onclick=stop(toggle);$("star").onclick=stop(()=>{starToggle(i);ui()});
 $("stshare").onclick=async()=>{const t=starText();if(navigator.share){try{await navigator.share({title:"Starred clips",text:t});return}catch(e){if(e&&e.name==="AbortError")return}}copyText(t,$("stshare"))};
 $("stcopy").onclick=()=>copyText(starText(),$("stcopy"));
-$("off").addEventListener("click",e=>e.stopPropagation());
+$("bl").addEventListener("click",e=>e.stopPropagation());
 $("stclear").onclick=()=>{if(!confirm("Clear all stars in this list?"))return;STARS.clear();try{localStorage.removeItem(SKEY)}catch(e){}drawStars()};
 /* swipe layer: pointer events plus a touch-event fallback (older iOS / in-app viewers); whichever fires first wins */
 let sx=0,sy=0,st=0,down=false,lastG=0;const T=$("touch");
