@@ -44,6 +44,12 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;font:14px/1.4 ui-mono
 .btn{display:inline-block;margin:8px 8px 0 0;padding:8px 14px;border-radius:8px;border:1px solid var(--mut);background:transparent;color:inherit;font:15px system-ui;text-decoration:none;cursor:pointer}
 .links{margin:10px 0 0}
 #star.on{color:#ffc107}
+#meta{z-index:2;position:absolute;left:10px;top:calc(10px + env(safe-area-inset-top));max-width:calc(100% - 80px);display:none;padding:7px 11px;border-radius:10px;
+ background:rgba(0,0,0,.85);font:13px/1.3 system-ui;pointer-events:none}
+.player.hasmeta #meta{display:block}
+#meta div{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#meta .mt{color:#ffb4a8;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:12px}
+#meta .mv{font-weight:600;font-size:14px}#meta .mc{opacity:.8}
 #off{z-index:3;position:absolute;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:calc(100% - 90px);display:none;padding:7px 12px;border-radius:999px;
  background:rgba(0,0,0,.7);color:#fff;font:600 14px/1.2 system-ui;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:1px solid rgba(255,255,255,.35)}
 .player.hasoff #off{display:block}.player.hasoff #hint{bottom:calc(58px + env(safe-area-inset-bottom))}.player.hasoff #cap{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
@@ -60,7 +66,7 @@ li .st.on{color:#e0a800}
 <p class="help">Short link: <code>#l=name</code> opens <code>lists/name.json</code> saved in this repo. Long link format: <code>#p1=ID~start~end~label|ID~start~end~label&amp;t=Title</code>, labels URL-encoded twice (the Clip Playlist format). An optional fifth field <code>~group</code> adds a group tag.</p></div>
 <div class="hasclips">
 <div class="player" id="box"><div id="yt"></div><div id="touch"></div>
- <div id="cap"></div><div id="prog"><div id="pfill"></div></div><div id="toast"></div><a id="off" target="_blank" rel="noopener"></a>
+ <div id="cap"></div><div id="prog"><div id="pfill"></div></div><div id="toast"></div><div id="meta"></div><a id="off" target="_blank" rel="noopener"></a>
  <div class="ctl"><button id="star" aria-label="Star this clip">☆</button><button id="prev" aria-label="Previous clip">▲</button><button id="pp" aria-label="Play or pause">❚❚</button><button id="next" aria-label="Next clip">▼</button></div>
  <button id="fsb" aria-label="Full screen">⛶</button>
  <div id="hint">Press play to start</div></div>
@@ -90,6 +96,8 @@ function parseHash(h){h=(h||"").replace(/^#/,"");const q={};
    if(x.status===200){const j=JSON.parse(x.responseText);if(!title)title=j.title||"";
     (j.clips||[]).forEach(c=>{const v=String(c.v||""),s=+c.s,e=+c.e;if(!/^[A-Za-z0-9_-]{11}$/.test(v)||!(s>=0)||!(e>s)){bad++;return}
      const o={v,s,e,t:`${fmt(s)}–${fmt(e)}`,l:String(c.l||"")};if(c.g)o.g=String(c.g);
+     /* optional search term, video title and channel, shown in a box at the top left of the video */
+     ["term","title","channel"].forEach(k=>{if(c[k])o[k]=String(c[k])});
      /* optional official link: "official":{"url":"https://...","label":"..."} shown at the bottom of the video */
      if(c.official&&/^https:\/\//i.test(String(c.official.url||"")))o.off={url:String(c.official.url),label:String(c.official.label||"Official link")};clips.push(o)})}
    else lerr=`No saved list named "${name}".`}catch(err){lerr=`Could not load the list "${name}".`}}else lerr="That list name isn't valid.";
@@ -129,7 +137,7 @@ function starLink(){const L=starred(),t=(H.title||document.title)+" (starred)";
  return location.origin+location.pathname+"#p1="+L.map(c=>`${c.v}~${c.s}~${c.e}~${e2(c.l)}`+(c.g?`~${e2(c.g)}`:"")).join("%7C")+"&t="+e2(t)}
 function starText(){const L=starred();
  return `${H.title||document.title}: ${L.length} starred clip${L.length===1?"":"s"}\n`+
-  L.map(c=>`${C.indexOf(c)+1}. ${c.g?"["+c.g+"] ":""}${c.l||c.v} (${c.t}) https://youtu.be/${c.v}?t=${Math.floor(c.s)}`+(c.off?`\n   ${c.off.label}: ${c.off.url}`:"")).join("\n")+
+  L.map(c=>`${C.indexOf(c)+1}. ${c.g?"["+c.g+"] ":""}${c.l||c.v} (${c.t})${c.title&&c.title!==c.l?` · "${c.title}"`:""}${c.channel?` · ${c.channel}`:""}${c.term?` · search: ${c.term}`:""} https://youtu.be/${c.v}?t=${Math.floor(c.s)}`+(c.off?`\n   ${c.off.label}: ${c.off.url}`:"")).join("\n")+
   `\n\nPlay just these: ${starLink()}`}
 function drawStars(){const n=starred().length;
  $("star").classList.toggle("on",i>=0&&i<C.length&&STARS.has(cid(C[i])));$("star").textContent=$("star").classList.contains("on")?"★":"☆";
@@ -149,9 +157,11 @@ function toast(t){$("toast").textContent=t;$("toast").classList.add("show");clea
 function setPaused(v){paused=v;box.classList.toggle("paused",v);$("pp").textContent=v?"▶":"❚❚"}
 function offLink(){const c=i>=0&&i<C.length?C[i]:null,a=$("off");box.classList.toggle("hasoff",!!(c&&c.off));
  if(c&&c.off){a.href=c.off.url;a.textContent="↗ "+c.off.label}else a.removeAttribute("href")}
-function info(){const c=C[i];offLink();$("now").textContent=`Clip ${i+1} of ${C.length}: ${c.l||""} (${c.t})`;caption();mark();drawStars()}
+function meta(){const c=i>=0&&i<C.length?C[i]:null,m=$("meta"),on=!!(c&&(c.term||c.title||c.channel));box.classList.toggle("hasmeta",on);m.textContent="";if(!on)return;
+ [["mt",c.term?"🔎 "+c.term:""],["mv",c.title||c.l||""],["mc",c.channel||""]].forEach(([k,t])=>{if(!t)return;const d=document.createElement("div");d.className=k;d.textContent=t;m.appendChild(d)})}
+function info(){const c=C[i];offLink();meta();$("now").textContent=`Clip ${i+1} of ${C.length}: ${c.l||""} (${c.t})`;caption();mark();drawStars()}
 function play(k){while(k<C.length&&!ok(k))k++;
- if(k>=C.length){i=C.length;clearInterval(timer);$("now").textContent="Finished all clips.";offLink();toast("End");setPaused(true);mark();return}
+ if(k>=C.length){i=C.length;clearInterval(timer);$("now").textContent="Finished all clips.";offLink();meta();toast("End");setPaused(true);mark();return}
  if(k<0)k=0;i=k;const c=C[k];$("msg").textContent="";
  P.loadVideoById({videoId:c.v,startSeconds:c.s,endSeconds:c.e});info();ui();
  clearInterval(timer);timer=setInterval(()=>{try{const t=P.getCurrentTime();$("pfill").style.width=Math.max(0,Math.min(100,(t-c.s)/(c.e-c.s)*100))+"%";
