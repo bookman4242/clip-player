@@ -20,4 +20,4 @@ Official link: a clip in a saved list can carry `"official": {"url": "https://..
 
 On-screen info: a clip can also carry `"term"` (the search term), `"title"` (the YouTube video title) and `"channel"`, plus `"story"` (one sentence on the story behind it). Any of them shows in a box at the top left of the video, in full screen too; a missing title falls back to the clip's label. Clips with none of the three look as before.
 
-Full video: every clip has a "▶ Full video" button at the bottom left of the video (next to the official link when there is one) that opens the whole YouTube video from the start. It is built from the clip's video id, so lists need no extra field.
+Full video: every clip has a "▶ Full video" button beside the video title in the top-left info box that opens the whole YouTube video from the start. It is built from the clip's video id, so lists need no extra field; clips with no title show their label there.
