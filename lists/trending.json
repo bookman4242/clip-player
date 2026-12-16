@@ -6,105 +6,165 @@
    "s": 106,
    "e": 156,
    "l": "“weather forecast snow storm”: This Christmas snow storm just got bigger (Weatherman Plus)",
-   "g": "Weather"
+   "g": "Weather",
+   "official": {
+    "url": "https://www.wpc.ncep.noaa.gov/",
+    "label": "NOAA Weather Prediction Center forecasts"
+   }
   },
   {
    "v": "BvibUqczc2M",
    "s": 0,
    "e": 58,
    "l": "“snow squall”: Caught in a Montana snow squall, whiteout among 18-wheelers (Travel Talk Show)",
-   "g": "Weather"
+   "g": "Weather",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=vJetklKmR9E",
+    "label": "National Weather Service: snow squall safety video"
+   }
   },
   {
    "v": "YxiOekV5YSw",
    "s": 149,
    "e": 199,
    "l": "“star wars knights of the old republic remake”: Remaking the game you remember (GamesRadar)",
-   "g": "Games"
+   "g": "Games",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=NmhPnuzCcqk",
+    "label": "Official announcement trailer (Star Wars)"
+   }
   },
   {
    "v": "4xx51-cZBNc",
    "s": 108,
    "e": 158,
    "l": "“games”: Charlie watches Game Awards trailers (Moist Charlie Clips)",
-   "g": "Games"
+   "g": "Games",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=2BzzL39yxYU",
+    "label": "The Game Awards 2026 official livestream"
+   }
   },
   {
    "v": "D79F5qwt7tQ",
    "s": 28,
    "e": 78,
    "l": "“connections hint today”: Art plays Connections for December 16 (Rise to the Equation)",
-   "g": "Games"
+   "g": "Games",
+   "official": {
+    "url": "https://www.nytimes.com/games/connections",
+    "label": "Play today's Connections (NYT Games)"
+   }
   },
   {
    "v": "rS-MpDztZPE",
    "s": 65,
    "e": 115,
    "l": "“doomsday review”: Avengers: Doomsday movie review (Jeremy Jahns)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "label": "Avengers: Doomsday final trailer (Marvel)"
+   }
   },
   {
    "v": "eu4i1fHVVB0",
    "s": 109,
    "e": 159,
    "l": "“avengers doomsday”: Opens to 46% on Rotten Tomatoes (Tyrone Magnus)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+    "label": "Avengers: Doomsday official trailer (Marvel)"
+   }
   },
   {
    "v": "pZNmOG94CRY",
    "s": 240,
    "e": 290,
    "l": "“avengers secret wars”: Doomsday ending and the Secret Wars post-credits scene (Heavy Spoilers)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.marvel.com/movies",
+    "label": "Marvel Studios movies (official)"
+   }
   },
   {
    "v": "BVBy5A6Gu_w",
    "s": 0,
    "e": 58,
    "l": "“vanessa kirby”: Vanessa Kirby on how Sue Storm has changed (HeyUGuys)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=CYX4KEQdFd8",
+    "label": "Vanessa Kirby at the Doomsday world premiere (Marvel)"
+   }
   },
   {
    "v": "lC3Ep-kjsSw",
    "s": 27,
    "e": 77,
    "l": "“chris hemsworth”: The Wiggles play charades with Chris Hemsworth (The Wiggles)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=sLC4lp0YK-c",
+    "label": "Chris Hemsworth at the Doomsday world premiere (Marvel)"
+   }
   },
   {
    "v": "RI5VNL6UPJc",
    "s": 0,
    "e": 58,
    "l": "“captain america”: Chris Evans on his Avengers: Doomsday reunion (HeyUGuys)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=zJtmDGjX-BY",
+    "label": "Chris Evans on returning as Steve Rogers (Marvel)"
+   }
   },
   {
    "v": "WC8qTqVfQz8",
    "s": 158,
    "e": 208,
    "l": "“xmen”: Kai Cenat's Avengers stream (Brett Cooper)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=SlLnfqcIc7c",
+    "label": "Road To Doomsday official trailer (Kai Cenat)"
+   }
   },
   {
    "v": "pQdkE_UNosg",
    "s": 135,
    "e": 185,
    "l": "“dune 3”: Thoughts from someone who read all 6 books (Daniel Greene)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+    "label": "Dune: Part Three final trailer (Warner Bros.)"
+   }
   },
   {
    "v": "4ZWU4xwzejY",
    "s": 57,
    "e": 107,
    "l": "“pluribus season 2”: Rhea Seehorn on filming Pluribus (Jimmy Kimmel Live)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=a6lzvWby9UE",
+    "label": "Pluribus official trailer (Apple TV)"
+   }
   },
   {
    "v": "NK4EExPGSBM",
    "s": 219,
    "e": 269,
    "l": "“owen wilson”: Lilli Kay on Stick, the Owen Wilson golf comedy (Welcome to the Stage)",
-   "g": "Movies & TV"
+   "g": "Movies & TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=m6ArXts5JPk",
+    "label": "Stick season 2 official trailer (Apple TV)"
+   }
   },
   {
    "v": "glEJ38__zA0",
@@ -118,21 +178,33 @@
    "s": 57,
    "e": 107,
    "l": "“who won love island australia 2026”: Season 8 finale reunion recap (poison pixie)",
-   "g": "Reality TV"
+   "g": "Reality TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=DYqLD1uFlV4",
+    "label": "A happy ending for Phoebe and Oli? (Love Island Australia)"
+   }
   },
   {
    "v": "FkB456Dg6SU",
    "s": 122,
    "e": 172,
    "l": "“love island australia”: Was Jack seen with his ex before the finale? (KIIS Breakfast)",
-   "g": "Reality TV"
+   "g": "Reality TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=akGm5m_eYj8",
+    "label": "The vote for the final couples (Love Island Australia)"
+   }
   },
   {
    "v": "XJlwGuSHrvg",
    "s": 54,
    "e": 104,
    "l": "“mark karmalita”: Tabby and Mark's salsa, Strictly semi-final reaction (Tom James Clark)",
-   "g": "Reality TV"
+   "g": "Reality TV",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=D0YJXyPaVAk",
+    "label": "Tabby and Mark's semi-final salsa (BBC Strictly)"
+   }
   },
   {
    "v": "HPEoiSOiZIg",
@@ -160,63 +232,99 @@
    "s": 240,
    "e": 290,
    "l": "“harry meghan refused palace rooms”: Royals freeze out Harry and Meghan (Lady Colin Campbell)",
-   "g": "Royals"
+   "g": "Royals",
+   "official": {
+    "url": "https://sussex.com/",
+    "label": "The Sussexes' official site"
+   }
   },
   {
    "v": "9QgKiD8Nmx8",
    "s": 0,
    "e": 58,
    "l": "“christmas”: William and Catherine leave the King's pre-Christmas lunch (King's Guard Tours)",
-   "g": "Royals"
+   "g": "Royals",
+   "official": {
+    "url": "https://www.royal.uk/",
+    "label": "The Royal Family official site"
+   }
   },
   {
    "v": "ExPdlwQumU4",
    "s": 85,
    "e": 135,
    "l": "“dulles airport flights turbulence emergency”: Dulles turbulence, five emergencies (AviatorDB)",
-   "g": "Aviation"
+   "g": "Aviation",
+   "official": {
+    "url": "https://www.flydulles.com/",
+    "label": "Washington Dulles Airport official site"
+   }
   },
   {
    "v": "yVvvUN6RvSc",
    "s": 63,
    "e": 113,
    "l": "“nathan leftenant”: Remembering Nathan Leftenant and Cameo (Musicians Reveal with Joe Kelley)",
-   "g": "Music"
+   "g": "Music",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=MZjAantupsA",
+    "label": "Cameo, Word Up official music video"
+   }
   },
   {
    "v": "cTbak-5jLZY",
    "s": 20,
    "e": 70,
    "l": "“mary berry”: Mary Berry's Christmas tipsy trifle with Miranda Hart (Mary Berry)",
-   "g": "Food"
+   "g": "Food",
+   "official": {
+    "url": "https://www.youtube.com/@officialmaryberry",
+    "label": "Mary Berry official channel"
+   }
   },
   {
    "v": "RM66QnUPLME",
    "s": 62,
    "e": 112,
    "l": "“apple ios 27.3”: iOS 27.3: how to fix battery drain (iReviews)",
-   "g": "Tech"
+   "g": "Tech",
+   "official": {
+    "url": "https://www.apple.com/ios/",
+    "label": "Apple iOS official page"
+   }
   },
   {
    "v": "FgNNoUPlDzA",
    "s": 74,
    "e": 124,
    "l": "“cabela's final store state closure”: Cabela's closing in Hazelwood, MO (GRM Adventures)",
-   "g": "Shopping"
+   "g": "Shopping",
+   "official": {
+    "url": "https://stores.cabelas.com/us/mo/hazelwood/5555-st-louis-mills-boulevard.html",
+    "label": "Cabela's Hazelwood store page"
+   }
   },
   {
    "v": "6w_5YNnaVXA",
    "s": 0,
    "e": 47,
    "l": "“lottery”: Mega Millions drawing, December 15 (Florida Lottery)",
-   "g": "Money"
+   "g": "Money",
+   "official": {
+    "url": "https://www.youtube.com/watch?v=ClZ1wKLhSwk",
+    "label": "Official Mega Millions drawing, Dec 15 (MegaMillions)"
+   }
   },
   {
    "v": "RcBZcARaeDU",
    "s": 87,
    "e": 137,
    "l": "“s and p 500”: Markets are crashing: prepare for new lows? (Ricky Gutierrez)",
-   "g": "Money"
+   "g": "Money",
+   "official": {
+    "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/",
+    "label": "S&P 500 official index page (S&P Dow Jones Indices)"
+   }
   },
   {
    "v": "l0wttfTUcOA",
@@ -237,7 +345,11 @@
    "s": 137,
    "e": 187,
    "l": "“national grid”: Britain's power grid will fail next year (Nick Dixon)",
-   "g": "Politics"
+   "g": "Politics",
+   "official": {
+    "url": "https://www.nationalgrid.com/",
+    "label": "National Grid official site"
+   }
   }
  ]
 }
