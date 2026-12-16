@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Clip Player</title>
+<style>
+:root{color-scheme:light dark;--acc:#e0301e;--mut:#888}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:Canvas;color:CanvasText}
+body.fsOn{overflow:hidden}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+h1{margin:0 0 8px;font-size:26px}
+.player{position:relative;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;color:#fff}
+#yt{position:absolute;inset:0;width:100%;height:100%}
+.player.fs{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;aspect-ratio:auto;border-radius:0;z-index:9999}
+.player:fullscreen{width:100%;height:100%;aspect-ratio:auto;border-radius:0}
+.player:-webkit-full-screen{width:100%;height:100%;border-radius:0}
+/* swipe layer: always on over the video once the first clip has started */
+#touch{position:absolute;inset:0;z-index:1;background:rgba(0,0,0,.004);-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;touch-action:none;-webkit-user-select:none;user-select:none;cursor:pointer;display:none}
+.player.live #touch{display:block}
+#cap{z-index:2;position:absolute;left:0;right:0;bottom:0;padding:14px 64px calc(18px + env(safe-area-inset-bottom)) 16px;
+ background:linear-gradient(transparent,rgba(0,0,0,.75));font:600 15px/1.35 system-ui;pointer-events:none;opacity:0;transition:opacity .3s}
+#cap small{display:block;font-weight:400;opacity:.8}
+#prog{z-index:2;position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.25);pointer-events:none;opacity:0;transition:opacity .3s}
+#pfill{height:100%;width:0;background:var(--acc)}
+#toast{z-index:3;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:10px 18px;border-radius:999px;background:rgba(0,0,0,.65);
+ font:700 18px system-ui;pointer-events:none;opacity:0;transition:opacity .25s}
+#toast.show{opacity:1}
+/* controls inside the player */
+.ctl{z-index:3;position:absolute;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;opacity:0;transition:opacity .3s;pointer-events:none}
+.ctl button,#fsb{width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font:700 18px system-ui;cursor:pointer;display:grid;place-items:center}
+#fsb{z-index:3;position:absolute;top:calc(10px + env(safe-area-inset-top));right:10px;opacity:0;transition:opacity .3s;pointer-events:none}
+.player.live.ui #cap,.player.live.ui #prog,.player.live.ui .ctl,.player.live.ui #fsb,.player.paused #cap,.player.paused .ctl,.player.paused #fsb,.player.paused #prog{opacity:1;pointer-events:auto}
+#cap{pointer-events:none!important}#prog{pointer-events:none!important}
+#hint{z-index:2;position:absolute;left:50%;bottom:12px;transform:translateX(-50%);padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.6);font-size:13px;pointer-events:none;white-space:nowrap}
+.player.live #hint{display:none}
+label{display:flex;gap:6px;align-items:center;font-size:15px;margin:10px 0 0}
+#now{font-weight:600;margin-top:10px}#msg{color:var(--mut);font-size:14px;min-height:1.4em}
+.help{color:var(--mut);font-size:14px;margin:6px 0 0}
+ol{padding-left:28px}li{padding:4px 6px;border-radius:6px;cursor:pointer}
+li.on{background:color-mix(in srgb,var(--acc) 18%,transparent)}
+li.skip{opacity:.5}
+li small{color:var(--mut);margin-left:6px}
+#start{display:none}body.empty #start{display:block}body.empty .hasclips{display:none}
+textarea{width:100%;box-sizing:border-box;min-height:110px;font:14px/1.4 ui-monospace,monospace}
+.btn{display:inline-block;margin:8px 8px 0 0;padding:8px 14px;border-radius:8px;border:1px solid var(--mut);background:transparent;color:inherit;font:15px system-ui;text-decoration:none;cursor:pointer}
+.links{margin:10px 0 0}
+.g{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--acc);margin-right:6px}
+</style></head><body><div class="wrap">
+<h1 id="title">Clip Player</h1>
+<div id="start"><p>This player reads its clip list from the link. Paste a Clip Player or Clip Playlist link here to open it with swipe controls.</p>
+<textarea id="paste" placeholder="https://manojkrishnan.github.io/clip-playlist/#p1=..."></textarea>
+<button class="btn" id="go">Open</button><div id="perr" class="help"></div>
+<p class="help">Link format: <code>#p1=ID~start~end~label|ID~start~end~label&amp;t=Title</code>, labels URL-encoded twice (the Clip Playlist format). An optional fifth field <code>~group</code> adds a group tag.</p></div>
+<div class="hasclips">
+<div class="player" id="box"><div id="yt"></div><div id="touch"></div>
+ <div id="cap"></div><div id="prog"><div id="pfill"></div></div><div id="toast"></div>
+ <div class="ctl"><button id="prev" aria-label="Previous clip">▲</button><button id="pp" aria-label="Play or pause">❚❚</button><button id="next" aria-label="Next clip">▼</button></div>
+ <button id="fsb" aria-label="Full screen">⛶</button>
+ <div id="hint">Press play to start</div></div>
+<label>Speed <select id="rate"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="1.75">1.75x</option><option value="2">2x</option></select></label>
+<!--EXTRA_CONTROLS-->
+<p class="help">Swipe up on the video for the next clip, swipe down for the previous one, tap to pause or play. ⛶ toggles full screen. Keyboard: ↓/→ next, ↑/← previous, Space pause, F full screen.</p>
+<div class="links"><a class="btn" id="cp" target="_blank" rel="noopener">Open in Clip Playlist</a><button class="btn" id="copy">Copy link</button></div>
+<div id="now"></div><div id="msg"></div><ol id="list"></ol></div></div>
+<script>
+/* clip list comes from the link: #p1=ID~start~end~label[~group]|...&t=Title&r=2 (Clip Playlist format, labels URL-encoded twice) */
+const dec=x=>{for(let n=0;n<3&&/%[0-9A-Fa-f]{2}/.test(x);n++){try{const y=decodeURIComponent(x);if(y===x)break;x=y}catch(e){break}}return x};
+const once=x=>{try{return decodeURIComponent(x)}catch(e){return x}};
+const fmt=s=>{s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,"0");return h?`${h}:${String(m).padStart(2,"0")}:${x}`:`${m}:${x}`};
+function parseHash(h){h=(h||"").replace(/^#/,"");const q={};
+ h.split("&").forEach(kv=>{const j=kv.indexOf("=");if(j>0)q[kv.slice(0,j)]=kv.slice(j+1)});
+ const raw=q.p1||q.p||q.c||"";const clips=[];let bad=0;
+ if(raw){let body=once(raw);if(body.indexOf("|")<0&&body.indexOf("~")<0)body=once(body); /* tolerate an extra layer of encoding */
+  body.split("|").forEach(row=>{if(!row.trim())return;const f=row.split("~");const v=(f[0]||"").trim(),s=parseFloat(f[1]),e=parseFloat(f[2]);
+   if(!/^[A-Za-z0-9_-]{11}$/.test(v)||!(s>=0)||!(e>s)){bad++;return}
+   const c={v,s,e,t:`${fmt(s)}–${fmt(e)}`,l:dec(f[3]||"")};if(f[4])c.g=dec(f[4]);clips.push(c)})}
+ return{clips,bad,raw,title:q.t?dec(q.t):"",rate:parseFloat(q.r)||2}}
+const H=parseHash(location.hash);
+const C=H.clips; // [{g,v,s,e,t,l}, ...]
+const SKIP=null; // optional: function(clip){return true to skip}
+const RATE=[1,1.25,1.5,1.75,2].includes(H.rate)?H.rate:2; // default speed 2x; &r= in the link overrides
+window.addEventListener("hashchange",()=>location.reload());
+if(H.title){document.title=H.title;document.getElementById("title").textContent=H.title}
+else if(C.length){document.title=`${C.length} Clips`;document.getElementById("title").textContent=`${C.length} Clips`}
+function toHash(u){u=(u||"").trim();const j=u.indexOf("#");return j>=0?u.slice(j):""}
+document.getElementById("go").onclick=()=>{const h=toHash(document.getElementById("paste").value);
+ if(!parseHash(h).clips.length){document.getElementById("perr").textContent="No clips found in that link. It needs a #p1=... part.";return}
+ location.hash=h.slice(1)};
+if(!C.length){document.body.classList.add("empty");if(H.raw)document.getElementById("perr").textContent="This link has no clips that could be read."}
+else{{const e2=x=>encodeURIComponent(encodeURIComponent(x));document.getElementById("cp").href="https://manojkrishnan.github.io/clip-playlist/#p1="+C.map(c=>`${c.v}~${c.s}~${c.e}~${e2(c.l)}`).join("%7C")}
+ document.getElementById("copy").onclick=async()=>{try{await navigator.clipboard.writeText(location.href);document.getElementById("copy").textContent="Copied"}catch(e){prompt("Copy this link:",location.href)}};
+ if(H.bad)setTimeout(()=>{document.getElementById("msg").textContent=`${H.bad} clip(s) in the link could not be read and were left out.`},0)}
+/* remember where you were in each list on this device */
+const KEY="clipPos:"+(()=>{let h=0;for(const ch of H.raw)h=(h*31+ch.charCodeAt(0))|0;return h})();
+let P,ready=false,i=-1,timer=null,paused=false;const $=id=>document.getElementById(id);const box=$("box");
+const ok=k=>!C[k].bad&&!(SKIP&&SKIP(C[k]));
+const first=()=>{let k=0;while(k<C.length&&!ok(k))k++;return k};
+{const L=$("list"),fr=document.createDocumentFragment();C.forEach((c,k)=>{const li=document.createElement("li");li.dataset.k=k;
+ if(c.g){const g=document.createElement("span");g.className="g";g.textContent=c.g;li.appendChild(g)}
+ li.appendChild(document.createTextNode(c.l||c.v));const sm=document.createElement("small");sm.textContent=c.t;li.appendChild(sm);fr.appendChild(li)});L.appendChild(fr)}
+function mark(){if(i>=0&&i<C.length){try{localStorage.setItem(KEY,i)}catch(e){}}document.querySelectorAll("#list li").forEach(li=>{const k=+li.dataset.k;li.classList.toggle("on",k===i);li.classList.toggle("skip",!ok(k))})}
+let uiT,toastT;
+$("rate").value=RATE;
+function setRate(){try{P.setPlaybackRate(+$("rate").value)}catch(e){}}
+$("rate").onchange=()=>{if(ready)setRate()};
+function ui(){box.classList.add("ui");clearTimeout(uiT);uiT=setTimeout(()=>box.classList.remove("ui"),2500)}
+function caption(){if(i<0||i>=C.length)return;const c=C[i];$("cap").textContent="";const b=document.createElement("div");b.textContent=`${i+1}/${C.length}  ${c.l||c.v}`;
+ const s=document.createElement("small");s.textContent=c.t;b.appendChild(s);$("cap").appendChild(b)}
+function toast(t){$("toast").textContent=t;$("toast").classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>$("toast").classList.remove("show"),700)}
+function setPaused(v){paused=v;box.classList.toggle("paused",v);$("pp").textContent=v?"▶":"❚❚"}
+function info(){const c=C[i];$("now").textContent=`Clip ${i+1} of ${C.length}: ${c.l||""} (${c.t})`;caption();mark()}
+function play(k){while(k<C.length&&!ok(k))k++;
+ if(k>=C.length){i=C.length;clearInterval(timer);$("now").textContent="Finished all clips.";toast("End");setPaused(true);mark();return}
+ if(k<0)k=0;i=k;const c=C[k];$("msg").textContent="";
+ P.loadVideoById({videoId:c.v,startSeconds:c.s,endSeconds:c.e});info();ui();
+ clearInterval(timer);timer=setInterval(()=>{try{const t=P.getCurrentTime();$("pfill").style.width=Math.max(0,Math.min(100,(t-c.s)/(c.e-c.s)*100))+"%";
+  if(i===k&&t>=c.e-0.3)play(k+1)}catch(e){}},300);}
+function next(){if(!ready)return;play(i+1);toast("▼ Next")}
+function prev(){if(!ready)return;let k=Math.min(i,C.length)-1;while(k>0&&!ok(k))k--;play(Math.max(k,0));toast("▲ Previous")}
+function toggle(){if(!ready)return;if(i>=C.length){play(first());return}
+ if(paused){P.playVideo();setPaused(false);toast("▶")}else{P.pauseVideo();setPaused(true);toast("❚❚")}ui()}
+/* full screen: CSS fill-the-page only. No Fullscreen API and no orientation lock, because phones rotate to landscape in native full screen; the player follows however the phone is held */
+const isFs=()=>box.classList.contains("fs");
+function enterFs(){box.classList.add("fs");document.body.classList.add("fsOn");ui()}
+function exitFs(){box.classList.remove("fs");document.body.classList.remove("fsOn");
+ if(document.fullscreenElement||document.webkitFullscreenElement){const x=document.exitFullscreen||document.webkitExitFullscreen;try{x&&x.call(document)}catch(e){}}}
+["fullscreenchange","webkitfullscreenchange"].forEach(ev=>document.addEventListener(ev,()=>{if(!(document.fullscreenElement||document.webkitFullscreenElement)&&isFs()){box.classList.remove("fs");document.body.classList.remove("fsOn")}}));
+const stop=f=>e=>{e.stopPropagation();f()};
+$("fsb").onclick=stop(()=>isFs()?exitFs():enterFs());$("next").onclick=stop(next);$("prev").onclick=stop(prev);$("pp").onclick=stop(toggle);
+/* swipe layer: pointer events plus a touch-event fallback (older iOS / in-app viewers); whichever fires first wins */
+let sx=0,sy=0,st=0,down=false,lastG=0;const T=$("touch");
+function gStart(x,y){down=true;sx=x;sy=y;st=Date.now()}
+function gEnd(x,y){if(!down)return;down=false;const now=Date.now();if(now-lastG<350)return;lastG=now;
+ const dx=x-sx,dy=y-sy,dt=now-st,min=Math.max(30,box.clientHeight*0.07);
+ if(Math.abs(dy)>min&&Math.abs(dy)>Math.abs(dx)*1.2&&dt<1000){dy<0?next():prev()}
+ else if(Math.abs(dx)<14&&Math.abs(dy)<14){toggle()}}
+T.addEventListener("touchstart",e=>{const p=e.changedTouches[0];gStart(p.clientX,p.clientY)},{passive:true});
+T.addEventListener("touchmove",e=>{e.preventDefault()},{passive:false});
+T.addEventListener("touchend",e=>{e.preventDefault();const p=e.changedTouches[0];gEnd(p.clientX,p.clientY)},{passive:false});
+T.addEventListener("touchcancel",()=>{down=false});
+T.addEventListener("pointerdown",e=>{if(e.pointerType==="touch")return;gStart(e.clientX,e.clientY)});
+T.addEventListener("pointerup",e=>{if(e.pointerType==="touch")return;gEnd(e.clientX,e.clientY)});
+T.addEventListener("pointermove",e=>{if(e.pointerType==="mouse")ui()});
+T.addEventListener("dblclick",()=>isFs()?exitFs():enterFs());
+T.addEventListener("wheel",e=>{e.preventDefault();if(Math.abs(e.deltaY)<30||T.dataset.lock)return;T.dataset.lock=1;setTimeout(()=>delete T.dataset.lock,600);e.deltaY>0?next():prev()},{passive:false});
+document.addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest("input,textarea"))return;
+ const k=e.key;if(k==="ArrowDown"||k==="ArrowRight"||k==="PageDown"||k==="n"){e.preventDefault();next()}
+ else if(k==="ArrowUp"||k==="ArrowLeft"||k==="PageUp"||k==="p"){e.preventDefault();prev()}
+ else if(k===" "||k==="k"){e.preventDefault();toggle()}
+ else if(k==="f"){isFs()?exitFs():enterFs()}
+ else if(k==="Escape"&&isFs())exitFs()});
+/* player: controls hidden because the swipe layer replaces them; the very first play is a tap on YouTube's own button (phones require that) */
+window.onYouTubeIframeAPIReady=()=>{P=new YT.Player("yt",{playerVars:{playsinline:1,rel:0,fs:0,controls:0,disablekb:1,iv_load_policy:3},events:{
+ onReady:()=>{ready=true;let r=-1;try{r=parseInt(localStorage.getItem(KEY))}catch(e){}i=(r>0&&r<C.length&&ok(r))?r:first();if(i<C.length){const c=C[i];P.cueVideoById({videoId:c.v,startSeconds:c.s,endSeconds:c.e});info()}
+  $("msg").textContent=i>0?`Ready to resume at clip ${i+1}. Tap play on the video, or tap any clip below.`:"Ready. Tap play on the video to start."},
+ onStateChange:e=>{const S=YT.PlayerState;
+  if(e.data===S.PLAYING){setRate();setPaused(false);if(!box.classList.contains("live")){box.classList.add("live");play(i)}}
+  else if(e.data===S.PAUSED)setPaused(true);
+  else if(e.data===S.ENDED&&box.classList.contains("live"))play(i+1)},
+ onError:e=>{if(i<0||i>=C.length)return;const k=i;C[k].bad=true;$("msg").textContent=`Clip ${k+1} can't play here (YouTube error ${e.data}). Skipping.`;
+  box.classList.add("live");setTimeout(()=>{if(i===k)play(k+1)},1500)}}})};
+$("list").onclick=e=>{const li=e.target.closest("li");if(li&&ready){C[+li.dataset.k].bad=false;box.classList.add("live");play(+li.dataset.k)}};
+mark();
+if(C.length){const s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";document.head.appendChild(s)}
+</script>
+</body></html>
