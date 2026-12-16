@@ -18,4 +18,4 @@ Starring: tap ☆ on the video (S on a keyboard, or the star beside a clip in th
 
 Official link: a clip in a saved list can carry `"official": {"url": "https://...", "label": "Official trailer"}`. The player shows it as a tappable button at the bottom left of the video that stays visible, in full screen too, and the starred-clip text includes it. Clips without it look as before.
 
-On-screen info: a clip can also carry `"term"` (the search term), `"title"` (the YouTube video title) and `"channel"`. Any of them shows in a box at the top left of the video, in full screen too; a missing title falls back to the clip's label. Clips with none of the three look as before.
+On-screen info: a clip can also carry `"term"` (the search term), `"title"` (the YouTube video title) and `"channel"`, plus `"story"` (one sentence on the story behind it). Any of them shows in a box at the top left of the video, in full screen too; a missing title falls back to the clip's label. Clips with none of the three look as before.
