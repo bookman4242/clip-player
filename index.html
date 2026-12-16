@@ -49,7 +49,7 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;font:14px/1.4 ui-mono
 <div id="start"><p>This player reads its clip list from the link. Paste a Clip Player or Clip Playlist link here to open it with swipe controls.</p>
 <textarea id="paste" placeholder="https://manojkrishnan.github.io/clip-playlist/#p1=..."></textarea>
 <button class="btn" id="go">Open</button><div id="perr" class="help"></div>
-<p class="help">Link format: <code>#p1=ID~start~end~label|ID~start~end~label&amp;t=Title</code>, labels URL-encoded twice (the Clip Playlist format). An optional fifth field <code>~group</code> adds a group tag.</p></div>
+<p class="help">Short link: <code>#l=name</code> opens <code>lists/name.json</code> saved in this repo. Long link format: <code>#p1=ID~start~end~label|ID~start~end~label&amp;t=Title</code>, labels URL-encoded twice (the Clip Playlist format). An optional fifth field <code>~group</code> adds a group tag.</p></div>
 <div class="hasclips">
 <div class="player" id="box"><div id="yt"></div><div id="touch"></div>
  <div id="cap"></div><div id="prog"><div id="pfill"></div></div><div id="toast"></div>
@@ -68,12 +68,21 @@ const once=x=>{try{return decodeURIComponent(x)}catch(e){return x}};
 const fmt=s=>{s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,"0");return h?`${h}:${String(m).padStart(2,"0")}:${x}`:`${m}:${x}`};
 function parseHash(h){h=(h||"").replace(/^#/,"");const q={};
  h.split("&").forEach(kv=>{const j=kv.indexOf("=");if(j>0)q[kv.slice(0,j)]=kv.slice(j+1)});
- const raw=q.p1||q.p||q.c||"";const clips=[];let bad=0;
+ let raw=q.p1||q.p||q.c||"";const clips=[];let bad=0;
  if(raw){let body=once(raw);if(body.indexOf("|")<0&&body.indexOf("~")<0)body=once(body); /* tolerate an extra layer of encoding */
   body.split("|").forEach(row=>{if(!row.trim())return;const f=row.split("~");const v=(f[0]||"").trim(),s=parseFloat(f[1]),e=parseFloat(f[2]);
    if(!/^[A-Za-z0-9_-]{11}$/.test(v)||!(s>=0)||!(e>s)){bad++;return}
    const c={v,s,e,t:`${fmt(s)}–${fmt(e)}`,l:dec(f[3]||"")};if(f[4])c.g=dec(f[4]);clips.push(c)})}
- return{clips,bad,raw,title:q.t?dec(q.t):"",rate:parseFloat(q.r)||2}}
+ let title=q.t?dec(q.t):"",lerr="";
+ /* short link: #l=name loads lists/name.json ({title, clips:[{v,s,e,l,g}]}) saved in this repo */
+ if(!raw&&q.l){const name=dec(q.l).toLowerCase();
+  if(/^[a-z0-9_-]{1,60}$/.test(name)){try{const x=new XMLHttpRequest();x.open("GET","lists/"+name+".json?"+Date.now().toString(36).slice(0,-4),false);x.send();
+   if(x.status===200){const j=JSON.parse(x.responseText);if(!title)title=j.title||"";
+    (j.clips||[]).forEach(c=>{const v=String(c.v||""),s=+c.s,e=+c.e;if(!/^[A-Za-z0-9_-]{11}$/.test(v)||!(s>=0)||!(e>s)){bad++;return}
+     const o={v,s,e,t:`${fmt(s)}–${fmt(e)}`,l:String(c.l||"")};if(c.g)o.g=String(c.g);clips.push(o)})}
+   else lerr=`No saved list named "${name}".`}catch(err){lerr=`Could not load the list "${name}".`}}else lerr="That list name isn't valid.";
+  raw="l="+name}
+ return{clips,bad,raw,title,lerr,rate:parseFloat(q.r)||2}}
 const H=parseHash(location.hash);
 const C=H.clips; // [{g,v,s,e,t,l}, ...]
 const SKIP=null; // optional: function(clip){return true to skip}
@@ -85,7 +94,7 @@ function toHash(u){u=(u||"").trim();const j=u.indexOf("#");return j>=0?u.slice(j
 document.getElementById("go").onclick=()=>{const h=toHash(document.getElementById("paste").value);
  if(!parseHash(h).clips.length){document.getElementById("perr").textContent="No clips found in that link. It needs a #p1=... part.";return}
  location.hash=h.slice(1)};
-if(!C.length){document.body.classList.add("empty");if(H.raw)document.getElementById("perr").textContent="This link has no clips that could be read."}
+if(!C.length){document.body.classList.add("empty");if(H.raw)document.getElementById("perr").textContent=H.lerr||"This link has no clips that could be read."}
 else{{const e2=x=>encodeURIComponent(encodeURIComponent(x));document.getElementById("cp").href="https://manojkrishnan.github.io/clip-playlist/#p1="+C.map(c=>`${c.v}~${c.s}~${c.e}~${e2(c.l)}`).join("%7C")}
  document.getElementById("copy").onclick=async()=>{try{await navigator.clipboard.writeText(location.href);document.getElementById("copy").textContent="Copied"}catch(e){prompt("Copy this link:",location.href)}};
  if(H.bad)setTimeout(()=>{document.getElementById("msg").textContent=`${H.bad} clip(s) in the link could not be read and were left out.`},0)}
