@@ -15,3 +15,5 @@ Long link format (same as Clip Playlist, plus an optional title and group), stil
 Swipe up for the next clip, down for the previous one, tap to pause. The ⛶ button fills the screen without forcing landscape. The player remembers your place in each list on each device.
 
 Starring: tap ☆ on the video (S on a keyboard, or the star beside a clip in the list) to star the clip. Stars are saved per list on each device. Under the player, **Share starred** opens the phone's share sheet (or copies) with a text list of the starred clips, each with a YouTube link at its start time, plus a link that plays only the starred clips. **Copy starred** copies the same text, and **Play starred only** opens that link.
+
+Official link: a clip in a saved list can carry `"official": {"url": "https://...", "label": "Official trailer"}`. The player shows it as a tappable button at the bottom left of the video that stays visible, in full screen too, and the starred-clip text includes it. Clips without it look as before.
