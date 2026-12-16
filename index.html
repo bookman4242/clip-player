@@ -43,6 +43,11 @@ li small{color:var(--mut);margin-left:6px}
 textarea{width:100%;box-sizing:border-box;min-height:110px;font:14px/1.4 ui-monospace,monospace}
 .btn{display:inline-block;margin:8px 8px 0 0;padding:8px 14px;border-radius:8px;border:1px solid var(--mut);background:transparent;color:inherit;font:15px system-ui;text-decoration:none;cursor:pointer}
 .links{margin:10px 0 0}
+#star.on{color:#ffc107}
+li .st{border:0;background:transparent;color:var(--mut);font-size:18px;padding:0 6px 0 0;cursor:pointer;vertical-align:-1px}
+li .st.on{color:#e0a800}
+#stars{margin:14px 0 0;padding:10px 12px;border:1px solid color-mix(in srgb,var(--mut) 50%,transparent);border-radius:8px}
+#stars h2{margin:0;font-size:17px}#stars .btn{padding:6px 12px;font-size:14px}
 .g{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--acc);margin-right:6px}
 </style></head><body><div class="wrap">
 <h1 id="title">Clip Player</h1>
@@ -53,13 +58,15 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;font:14px/1.4 ui-mono
 <div class="hasclips">
 <div class="player" id="box"><div id="yt"></div><div id="touch"></div>
  <div id="cap"></div><div id="prog"><div id="pfill"></div></div><div id="toast"></div>
- <div class="ctl"><button id="prev" aria-label="Previous clip">▲</button><button id="pp" aria-label="Play or pause">❚❚</button><button id="next" aria-label="Next clip">▼</button></div>
+ <div class="ctl"><button id="star" aria-label="Star this clip">☆</button><button id="prev" aria-label="Previous clip">▲</button><button id="pp" aria-label="Play or pause">❚❚</button><button id="next" aria-label="Next clip">▼</button></div>
  <button id="fsb" aria-label="Full screen">⛶</button>
  <div id="hint">Press play to start</div></div>
 <label>Speed <select id="rate"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="1.75">1.75x</option><option value="2">2x</option></select></label>
 <!--EXTRA_CONTROLS-->
-<p class="help">Swipe up on the video for the next clip, swipe down for the previous one, tap to pause or play. ⛶ toggles full screen. Keyboard: ↓/→ next, ↑/← previous, Space pause, F full screen.</p>
+<p class="help">Swipe up on the video for the next clip, swipe down for the previous one, tap to pause or play. ⛶ toggles full screen. ☆ stars the clip. Keyboard: ↓/→ next, ↑/← previous, Space pause, F full screen, S star.</p>
 <div class="links"><a class="btn" id="cp" target="_blank" rel="noopener">Open in Clip Playlist</a><button class="btn" id="copy">Copy link</button></div>
+<div id="stars"><h2 id="sthead">Starred: 0</h2><p class="help" id="sthelp">Tap ☆ on the video (or S on a keyboard, or the star beside a clip below) to star it. Starred clips stay saved on this device.</p>
+ <div id="stbtns" hidden><button class="btn" id="stshare">Share starred</button><button class="btn" id="stcopy">Copy starred</button><a class="btn" id="stplay">Play starred only</a><button class="btn" id="stclear">Clear stars</button></div></div>
 <div id="now"></div><div id="msg"></div><ol id="list"></ol></div></div>
 <script>
 /* clip list comes from the link: #p1=ID~start~end~label[~group]|...&t=Title&r=2 (Clip Playlist format, labels URL-encoded twice) */
@@ -104,9 +111,28 @@ let P,ready=false,i=-1,timer=null,paused=false;const $=id=>document.getElementBy
 const ok=k=>!C[k].bad&&!(SKIP&&SKIP(C[k]));
 const first=()=>{let k=0;while(k<C.length&&!ok(k))k++;return k};
 {const L=$("list"),fr=document.createDocumentFragment();C.forEach((c,k)=>{const li=document.createElement("li");li.dataset.k=k;
+ const st=document.createElement("button");st.className="st";st.textContent="☆";st.setAttribute("aria-label","Star clip "+(k+1));li.appendChild(st);
  if(c.g){const g=document.createElement("span");g.className="g";g.textContent=c.g;li.appendChild(g)}
  li.appendChild(document.createTextNode(c.l||c.v));const sm=document.createElement("small");sm.textContent=c.t;li.appendChild(sm);fr.appendChild(li)});L.appendChild(fr)}
 function mark(){if(i>=0&&i<C.length){try{localStorage.setItem(KEY,i)}catch(e){}}document.querySelectorAll("#list li").forEach(li=>{const k=+li.dataset.k;li.classList.toggle("on",k===i);li.classList.toggle("skip",!ok(k))})}
+/* stars: saved per list on this device, keyed by video+window so they survive reordering */
+const SKEY="clipStars:"+KEY.slice(8),cid=c=>`${c.v}~${c.s}~${c.e}`;
+let STARS=new Set();try{STARS=new Set(JSON.parse(localStorage.getItem(SKEY)||"[]"))}catch(e){}
+const starred=()=>C.filter(c=>STARS.has(cid(c)));
+const e2=x=>encodeURIComponent(encodeURIComponent(x));
+function starLink(){const L=starred(),t=(H.title||document.title)+" (starred)";
+ return location.origin+location.pathname+"#p1="+L.map(c=>`${c.v}~${c.s}~${c.e}~${e2(c.l)}`+(c.g?`~${e2(c.g)}`:"")).join("%7C")+"&t="+e2(t)}
+function starText(){const L=starred();
+ return `${H.title||document.title}: ${L.length} starred clip${L.length===1?"":"s"}\n`+
+  L.map(c=>`${C.indexOf(c)+1}. ${c.g?"["+c.g+"] ":""}${c.l||c.v} (${c.t}) https://youtu.be/${c.v}?t=${Math.floor(c.s)}`).join("\n")+
+  `\n\nPlay just these: ${starLink()}`}
+function drawStars(){const n=starred().length;
+ $("star").classList.toggle("on",i>=0&&i<C.length&&STARS.has(cid(C[i])));$("star").textContent=$("star").classList.contains("on")?"★":"☆";
+ document.querySelectorAll("#list li").forEach(li=>{const b=li.querySelector(".st"),on=STARS.has(cid(C[+li.dataset.k]));b.classList.toggle("on",on);b.textContent=on?"★":"☆"});
+ $("sthead").textContent=`Starred: ${n}`;$("stbtns").hidden=!n;$("stplay").href=n?starLink():"#"}
+function starToggle(k){if(k<0||k>=C.length)return;const id=cid(C[k]),on=!STARS.has(id);on?STARS.add(id):STARS.delete(id);
+ try{localStorage.setItem(SKEY,JSON.stringify([...STARS]))}catch(e){}drawStars();if(k===i)toast(on?"★ Starred":"☆ Unstarred")}
+async function copyText(t,btn){try{await navigator.clipboard.writeText(t);const o=btn.textContent;btn.textContent="Copied";setTimeout(()=>btn.textContent=o,1500)}catch(e){prompt("Copy this:",t)}}
 let uiT,toastT;
 $("rate").value=RATE;
 function setRate(){try{P.setPlaybackRate(+$("rate").value)}catch(e){}}
@@ -116,7 +142,7 @@ function caption(){if(i<0||i>=C.length)return;const c=C[i];$("cap").textContent=
  const s=document.createElement("small");s.textContent=c.t;b.appendChild(s);$("cap").appendChild(b)}
 function toast(t){$("toast").textContent=t;$("toast").classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>$("toast").classList.remove("show"),700)}
 function setPaused(v){paused=v;box.classList.toggle("paused",v);$("pp").textContent=v?"▶":"❚❚"}
-function info(){const c=C[i];$("now").textContent=`Clip ${i+1} of ${C.length}: ${c.l||""} (${c.t})`;caption();mark()}
+function info(){const c=C[i];$("now").textContent=`Clip ${i+1} of ${C.length}: ${c.l||""} (${c.t})`;caption();mark();drawStars()}
 function play(k){while(k<C.length&&!ok(k))k++;
  if(k>=C.length){i=C.length;clearInterval(timer);$("now").textContent="Finished all clips.";toast("End");setPaused(true);mark();return}
  if(k<0)k=0;i=k;const c=C[k];$("msg").textContent="";
@@ -134,7 +160,10 @@ function exitFs(){box.classList.remove("fs");document.body.classList.remove("fsO
  if(document.fullscreenElement||document.webkitFullscreenElement){const x=document.exitFullscreen||document.webkitExitFullscreen;try{x&&x.call(document)}catch(e){}}}
 ["fullscreenchange","webkitfullscreenchange"].forEach(ev=>document.addEventListener(ev,()=>{if(!(document.fullscreenElement||document.webkitFullscreenElement)&&isFs()){box.classList.remove("fs");document.body.classList.remove("fsOn")}}));
 const stop=f=>e=>{e.stopPropagation();f()};
-$("fsb").onclick=stop(()=>isFs()?exitFs():enterFs());$("next").onclick=stop(next);$("prev").onclick=stop(prev);$("pp").onclick=stop(toggle);
+$("fsb").onclick=stop(()=>isFs()?exitFs():enterFs());$("next").onclick=stop(next);$("prev").onclick=stop(prev);$("pp").onclick=stop(toggle);$("star").onclick=stop(()=>{starToggle(i);ui()});
+$("stshare").onclick=async()=>{const t=starText();if(navigator.share){try{await navigator.share({title:"Starred clips",text:t});return}catch(e){if(e&&e.name==="AbortError")return}}copyText(t,$("stshare"))};
+$("stcopy").onclick=()=>copyText(starText(),$("stcopy"));
+$("stclear").onclick=()=>{if(!confirm("Clear all stars in this list?"))return;STARS.clear();try{localStorage.removeItem(SKEY)}catch(e){}drawStars()};
 /* swipe layer: pointer events plus a touch-event fallback (older iOS / in-app viewers); whichever fires first wins */
 let sx=0,sy=0,st=0,down=false,lastG=0;const T=$("touch");
 function gStart(x,y){down=true;sx=x;sy=y;st=Date.now()}
@@ -155,6 +184,7 @@ document.addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest("i
  const k=e.key;if(k==="ArrowDown"||k==="ArrowRight"||k==="PageDown"||k==="n"){e.preventDefault();next()}
  else if(k==="ArrowUp"||k==="ArrowLeft"||k==="PageUp"||k==="p"){e.preventDefault();prev()}
  else if(k===" "||k==="k"){e.preventDefault();toggle()}
+ else if(k==="s"){starToggle(i)}
  else if(k==="f"){isFs()?exitFs():enterFs()}
  else if(k==="Escape"&&isFs())exitFs()});
 /* player: controls hidden because the swipe layer replaces them; the very first play is a tap on YouTube's own button (phones require that) */
@@ -167,8 +197,8 @@ window.onYouTubeIframeAPIReady=()=>{P=new YT.Player("yt",{playerVars:{playsinlin
   else if(e.data===S.ENDED&&box.classList.contains("live"))play(i+1)},
  onError:e=>{if(i<0||i>=C.length)return;const k=i;C[k].bad=true;$("msg").textContent=`Clip ${k+1} can't play here (YouTube error ${e.data}). Skipping.`;
   box.classList.add("live");setTimeout(()=>{if(i===k)play(k+1)},1500)}}})};
-$("list").onclick=e=>{const li=e.target.closest("li");if(li&&ready){C[+li.dataset.k].bad=false;box.classList.add("live");play(+li.dataset.k)}};
-mark();
+$("list").onclick=e=>{const sb=e.target.closest(".st");if(sb){starToggle(+sb.parentNode.dataset.k);return}const li=e.target.closest("li");if(li&&ready){C[+li.dataset.k].bad=false;box.classList.add("live");play(+li.dataset.k)}};
+mark();drawStars();
 if(C.length){const s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";document.head.appendChild(s)}
 </script>
 </body></html>
