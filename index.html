@@ -179,7 +179,7 @@ function toggle(){if(!ready)return;if(i>=C.length){play(first());return}
  if(paused){P.playVideo();setPaused(false);toast("▶")}else{P.pauseVideo();setPaused(true);toast("❚❚")}ui()}
 /* full screen: CSS fill-the-page only. No Fullscreen API and no orientation lock, because phones rotate to landscape in native full screen; the player follows however the phone is held */
 const isFs=()=>box.classList.contains("fs");
-function enterFs(){box.classList.add("fs");document.body.classList.add("fsOn");ui()}
+function enterFs(){box.classList.add("fs");document.body.classList.add("fsOn");ui();/* real full screen where the browser allows it (hides the address bar on Android); no orientation lock, so the phone stays however it is held */const r=box.requestFullscreen||box.webkitRequestFullscreen;if(r){try{const q=r.call(box,{navigationUI:"hide"});if(q&&q.catch)q.catch(()=>{})}catch(e){}}}
 function exitFs(){box.classList.remove("fs");document.body.classList.remove("fsOn");
  if(document.fullscreenElement||document.webkitFullscreenElement){const x=document.exitFullscreen||document.webkitExitFullscreen;try{x&&x.call(document)}catch(e){}}}
 ["fullscreenchange","webkitfullscreenchange"].forEach(ev=>document.addEventListener(ev,()=>{if(!(document.fullscreenElement||document.webkitFullscreenElement)&&isFs()){box.classList.remove("fs");document.body.classList.remove("fsOn")}}));
