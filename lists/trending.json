@@ -686,6 +686,84 @@
    "channel": "Prof G Markets",
    "story": "New York Attorney General Letitia James opened an investigation into Nvidia over CEO Jensen Huang's affairs and Megaspeed dealings, after Huang told lawmakers about more affairs with foreign women.",
    "l": "“nvidia”: The Smoking Gun That Could Bring Down Jensen Huang (Prof G Markets)"
+  },
+  {
+   "v": "VENWy-Bp560",
+   "s": 52,
+   "e": 102,
+   "g": "Politics",
+   "term": "siria",
+   "title": "Breaking News: Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+   "channel": "Al Jazeera English",
+   "story": "An Israeli strike that Israel called a mistake hit a UN peacekeeping post in southern Syria, killing Nepalese peacekeepers and wounding at least 12.",
+   "l": "“siria”: Breaking News: Israeli military ‘inadvertently’ fires on UN facility in southern Syria (Al Jazeera English)",
+   "official": {
+    "url": "https://peacekeeping.un.org/en/mission/undof",
+    "label": "UN Disengagement Observer Force (UNDOF)"
+   }
+  },
+  {
+   "v": "_tZVQdw1k3I",
+   "s": 88,
+   "e": 138,
+   "g": "Money",
+   "term": "european union trade deal",
+   "title": "Who is really behind the massive EU-India trade deal? | DW News",
+   "channel": "DW News",
+   "story": "EU governments approved signing a historic free trade agreement with India, which Prime Minister Modi signed in Brussels.",
+   "l": "“european union trade deal”: Who is really behind the massive EU-India trade deal? | DW News (DW News)",
+   "official": {
+    "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en",
+    "label": "European Commission: EU–India trade"
+   }
+  },
+  {
+   "v": "jFAmCUHfB5Q",
+   "s": 23,
+   "e": 73,
+   "g": "Politics",
+   "term": "kim jong un",
+   "title": "North Korea's Kim Jong Un Opens Vegetable Factory and Shopping Mall Near Chinese Border | AC1B",
+   "channel": "DRM News",
+   "story": "Kim Jong Un opened a new factory and shopping mall near North Korea's border with China.",
+   "l": "“kim jong un”: North Korea's Kim Jong Un Opens Vegetable Factory and Shopping Mall Near Chinese Border | AC1B (DRM News)"
+  },
+  {
+   "v": "XlZQlv5U4II",
+   "s": 109,
+   "e": 159,
+   "g": "Accidents",
+   "term": "arnold dix",
+   "title": "Asansol Coal Mine Blast: 18 Dead, Missing Persons May Rise to 60, Says Suvendu Adhikari",
+   "channel": "The Tribune",
+   "story": "An explosion at the Chinakuri coal mine near Asansol in West Bengal killed at least 17 workers and left about 40 missing, as India's Prime Minister's Office reviewed the rescue.",
+   "l": "“arnold dix”: Asansol Coal Mine Blast: 18 Dead, Missing Persons May Rise to 60, Says Suvendu Adhikari (The Tribune)"
+  },
+  {
+   "v": "rgp4tPNSbF0",
+   "s": 240,
+   "e": 290,
+   "g": "Politics",
+   "term": "paul mashatile",
+   "title": "LIVE | DEPUTY PRESIDENT PAUL MASHATILE ADDRESSES NATIONAL DAY OF RECONCILIATION | 16 DEC 2026",
+   "channel": "MDNtv",
+   "story": "South Africa's Deputy President Paul Mashatile led the National Day of Reconciliation, saying reconciliation can't happen while liberation heroes are dishonoured.",
+   "l": "“paul mashatile”: LIVE | DEPUTY PRESIDENT PAUL MASHATILE ADDRESSES NATIONAL DAY OF RECONCILIATION | 16 DEC 2026 (MDNtv)",
+   "official": {
+    "url": "https://www.thepresidency.gov.za/",
+    "label": "The Presidency of South Africa"
+   }
+  },
+  {
+   "v": "nEw_HfiMrJw",
+   "s": 0,
+   "e": 58,
+   "g": "Music",
+   "term": "sex pistols",
+   "title": "Sex Pistols have cancelled concert as Steve Jones rushed to hospital",
+   "channel": "BANG Showbiz",
+   "story": "The Sex Pistols cancelled their Portsmouth show after guitarist Steve Jones was rushed to hospital.",
+   "l": "“sex pistols”: Sex Pistols have cancelled concert as Steve Jones rushed to hospital (BANG Showbiz)"
   }
  ]
 }
