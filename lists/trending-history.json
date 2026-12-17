@@ -1,5 +1,5 @@
 {
- "note": "One entry per pull. The next pull searches from the latest pulled_at and skips any video or story already listed here.",
+ "note": "One entry per pull. The next pull searches from the latest pulled_at in lists/trending.json. Skip any video listed here, and skip any story listed here unless the new trend reports a new development (a new event, ruling, death, release or announcement), which counts as a new story.",
  "pulls": [
   {
    "pulled_at": "2026-12-17T00:10:00Z",
