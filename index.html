@@ -52,6 +52,7 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;font:14px/1.4 ui-mono
 #meta .mv{font-weight:600;font-size:14px}#meta .mc{opacity:.8}
 #meta a{pointer-events:auto;display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.5);color:#fff;font:600 12px/1.4 system-ui;text-decoration:none;white-space:nowrap;vertical-align:1px}
 #meta .ms{margin-top:4px;padding-top:4px;border-top:1px solid rgba(255,255,255,.25);-webkit-line-clamp:3}
+#meta .ms.long{display:block;-webkit-line-clamp:unset;max-height:45vh;font-size:12px;line-height:1.35}
 #bl{z-index:3;position:absolute;left:12px;right:70px;bottom:calc(12px + env(safe-area-inset-bottom));display:none;gap:8px;flex-wrap:nowrap}
 #bl a{min-width:0;padding:7px 12px;border-radius:999px;background:rgba(0,0,0,.7);color:#fff;font:600 14px/1.2 system-ui;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:1px solid rgba(255,255,255,.35)}
 #off{display:none}.player.hasoff #off{display:block}
@@ -161,7 +162,7 @@ function setPaused(v){paused=v;box.classList.toggle("paused",v);$("pp").textCont
 function offLink(){const c=i>=0&&i<C.length?C[i]:null,a=$("off");box.classList.toggle("hasoff",!!(c&&c.off));
  if(c&&c.off){a.href=c.off.url;a.textContent="↗ "+c.off.label}else a.removeAttribute("href")}
 function meta(){const c=i>=0&&i<C.length?C[i]:null,m=$("meta"),on=!!c;box.classList.toggle("hasmeta",on);m.textContent="";if(!on)return;
- [["mt",c.term?"🔎 "+c.term:""],["mv",c.title||c.l||c.v],["mc",c.channel||""],["ms",c.story||""]].forEach(([k,t])=>{if(!t)return;const d=document.createElement("div");d.className=k;d.textContent=t;
+ [["mt",c.term?"🔎 "+c.term:""],["mv",c.title||c.l||c.v],["mc",c.channel||""],["ms",c.story||""]].forEach(([k,t])=>{if(!t)return;const d=document.createElement("div");d.className=k+(k==="ms"&&t.length>250?" long":"");d.textContent=t;
   if(k==="mv"){const a=document.createElement("a");a.id="full";a.href="https://www.youtube.com/watch?v="+c.v;a.target="_blank";a.rel="noopener";a.textContent="▶ Full video";a.onclick=e=>e.stopPropagation();d.appendChild(a)}
   m.appendChild(d)})}
 function info(){const c=C[i];offLink();meta();$("now").textContent=`Clip ${i+1} of ${C.length}: ${c.l||""} (${c.t})`;caption();mark();drawStars()}
