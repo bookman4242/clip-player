@@ -1,0 +1,311 @@
+{
+ "note": "One entry per pull. The next pull searches from the latest pulled_at and skips any video or story already listed here.",
+ "pulls": [
+  {
+   "pulled_at": "2026-12-17T00:10:00Z",
+   "window_start": "2026-12-16T00:10:00Z",
+   "stories": [
+    {
+     "term": "weather forecast snow storm",
+     "v": "fdL9dhkCAdw",
+     "story": "Forecasters warn that powerful storms could bring heavy rain, severe weather and snow to millions of Americans during Christmas week."
+    },
+    {
+     "term": "star wars knights of the old republic remake",
+     "v": "7EHxyNogJ5U",
+     "story": "The long-awaited Knights of the Old Republic remake was revealed at The Game Awards, reportedly after nearly being pulled from the show over a leak."
+    },
+    {
+     "term": "connections hint today",
+     "v": "D79F5qwt7tQ",
+     "story": "People are searching for hints and the answer to the New York Times Connections puzzle for Wednesday, December 16 (#1284)."
+    },
+    {
+     "term": "doomsday review",
+     "v": "wxyt8k-BIFk",
+     "story": "Reviews of Marvel's Avengers: Doomsday, out December 18, are in and sharply divided, with a record-low Rotten Tomatoes score for an Avengers film."
+    },
+    {
+     "term": "dune 3",
+     "v": "-ghLm1MKsLk",
+     "story": "Critics are reviewing Denis Villeneuve's Dune: Part Three, praising its visuals but questioning how much story is left on Arrakis."
+    },
+    {
+     "term": "pluribus season 2",
+     "v": "4ZWU4xwzejY",
+     "story": "Rhea Seehorn talked about shooting season 2 of Apple TV's Pluribus and a red-carpet mix-up."
+    },
+    {
+     "term": "owen wilson",
+     "v": "NK4EExPGSBM",
+     "story": "Apple TV renewed Owen Wilson's golf comedy Stick for a third season."
+    },
+    {
+     "term": "disney plus",
+     "v": "q-fgUCAi0Rc",
+     "story": "Hallmark movies are coming to Disney+ and Hulu, starting with holiday titles."
+    },
+    {
+     "term": "who won love island australia 2026",
+     "v": "NASh_Ak93j8",
+     "story": "Love Island Australia season 8 ended with Phoebe and Oli crowned the winners."
+    },
+    {
+     "term": "mark karmalita",
+     "v": "XJlwGuSHrvg",
+     "story": "Tabby Stoecker and her pro partner Mark were the last couple eliminated from Strictly Come Dancing before the final."
+    },
+    {
+     "term": "ethan klein",
+     "v": "mWASvWLIaJ0",
+     "story": "Former H3 Podcast intern Tamara released a 33-page statement about her affair with Ethan Klein, and his ex-co-host AB Ayad is reportedly planning legal action."
+    },
+    {
+     "term": "turtleboy",
+     "v": "Q5N9L1gPSOY",
+     "story": "A judge revoked bail and jailed blogger Aidan \"Turtleboy\" Kearney for violating the terms of his release."
+    },
+    {
+     "term": "bill gothard",
+     "v": "A8wMf42YYmg",
+     "story": "Bill Gothard, the evangelical teacher and IBLP founder linked to the Duggar family and accused of sexual harassment, has died at 92."
+    },
+    {
+     "term": "harry meghan refused palace rooms",
+     "v": "HJoLOMSG-3c",
+     "story": "Prince Harry and Meghan were reportedly refused permission to stay at royal palaces and will spend Christmas in the US."
+    },
+    {
+     "term": "dulles airport flights turbulence emergency",
+     "v": "kBPA7muWrZU",
+     "story": "Several jets near Washington Dulles hit severe turbulence and declared emergencies, briefly disrupting the airport."
+    },
+    {
+     "term": "nathan leftenant",
+     "v": "yVvvUN6RvSc",
+     "story": "Nathan Leftenant, trumpeter and founding member of the funk band Cameo, has died at 73."
+    },
+    {
+     "term": "mary berry",
+     "v": "cTbak-5jLZY",
+     "story": "Mary Berry made a controversial admission about Yorkshire puddings, and the brand Aunt Bessie's responded."
+    },
+    {
+     "term": "apple ios 27.3",
+     "v": "8fE-86Zny2w",
+     "story": "Apple released iOS 27.3 with a redesigned Health app and a fix for a flaw that could expose passwords as you type."
+    },
+    {
+     "term": "cabela's final store state closure",
+     "v": "FgNNoUPlDzA",
+     "story": "The Cabela's at the old St. Louis Mills mall in Hazelwood, Missouri, is closing."
+    },
+    {
+     "term": "lottery",
+     "v": "ClZ1wKLhSwk",
+     "story": "People are checking the winning Mega Millions numbers from the December 15 drawing for a $60 million jackpot."
+    },
+    {
+     "term": "s and p 500",
+     "v": "fBNswL4EHAk",
+     "story": "Stocks have swung on recession and AI fears, with the Dow and Nasdaq wiping out their 2026 gains."
+    },
+    {
+     "term": "tommy robinson",
+     "v": "Ikge6i3fi8Y",
+     "story": "UK activist Tommy Robinson was given a suspended sentence for a campaign of harassment against journalists."
+    },
+    {
+     "term": "national grid",
+     "v": "1LABT4bgVKo",
+     "story": "Britain's National Grid faces blackout warnings after reports of another grid collapse."
+    },
+    {
+     "term": "survivor",
+     "v": "ykHbSQXjgDU",
+     "story": "Survivor 51 is heading into its finale, with host Jeff Probst discussing the show's 'open era' and a coin-flip controversy."
+    },
+    {
+     "term": "justin trudeau",
+     "v": "Yq1CdBRpu8E",
+     "story": "Former Canadian prime minister Justin Trudeau talked publicly about falling for Katy Perry and what makes their relationship work."
+    },
+    {
+     "term": "beast games",
+     "v": "0fNShsGIhhc",
+     "story": "MrBeast's Beast Games returned for season 3 with a big twist at the end of its first episode."
+    },
+    {
+     "term": "sam altman",
+     "v": "gQ7L3OqshBU",
+     "story": "Andrew Garfield earned a Golden Globe nomination for playing OpenAI's Sam Altman in the new film Artificial."
+    },
+    {
+     "term": "castro",
+     "v": "z0NAy24Pa3U",
+     "story": "The new film Killing Castro, about plots to assassinate Fidel Castro, is out and being reviewed."
+    },
+    {
+     "term": "apple tv",
+     "v": "PdsH5UWTePs",
+     "story": "Apple TV released a new teaser for its Neuromancer series, based on William Gibson's novel."
+    },
+    {
+     "term": "harry potter",
+     "v": "GtCk3F-Hg0Q",
+     "story": "HBO's Harry Potter series held its world premiere in London, where transgender rights activists staged a protest."
+    },
+    {
+     "term": "silver palace redeem code",
+     "v": "G5mtxVMTwwk",
+     "story": "The new mystery game Silver Palace just launched, and players are looking for tips and redeem codes."
+    },
+    {
+     "term": "half punch codes",
+     "v": "VK9uISl0nsw",
+     "story": "Players of the Roblox game Half Punch are looking for the latest token codes."
+    },
+    {
+     "term": "bts",
+     "v": "cn48ZpDjQUM",
+     "story": "BTS's ARIRANG world tour reached Singapore, with festivities set up across 10 locations in the city."
+    },
+    {
+     "term": "influenza",
+     "v": "IgsLMzce01g",
+     "story": "Flu cases are climbing to high levels heading into the holidays."
+    },
+    {
+     "term": "supermoon",
+     "v": "Kh6obfESytU",
+     "story": "The Christmas Eve full moon will be the biggest supermoon of 2026, and people want to know how big and bright it will really look."
+    },
+    {
+     "term": "xiaomi redmi note 18",
+     "v": "ldYhmF7-GF4",
+     "story": "Xiaomi's Redmi Note 18 series, including a Pro Max model, is set to launch next week."
+    },
+    {
+     "term": "landman season 3",
+     "v": "adRq-QCj25s",
+     "story": "Paramount+ released first-look photos for season 3 of Taylor Sheridan's oil-industry drama Landman, returning in early 2027."
+    },
+    {
+     "term": "existing homeowners housing market 2027",
+     "v": "ti6l6I9gAHM",
+     "story": "Homebuilders warn that a frozen housing market, with existing owners staying put, could weigh on the 2027 economy."
+    },
+    {
+     "term": "el niño",
+     "v": "EN8cHMc7EoM",
+     "story": "Forecasters say a strengthening El Niño is reshaping the outlook for Christmas weather and the coming winter."
+    },
+    {
+     "term": "asesinato",
+     "v": "ee7D7FkaOrM",
+     "story": "Minnesota prosecutors charged a federal immigration agent with murder in the fatal shooting of ICU nurse Alex Pretti in Minneapolis."
+    },
+    {
+     "term": "マイクロン 決算",
+     "v": "ys_sOlP1psc",
+     "story": "Apple and Micron announced an $8.5 billion deal for US-made memory chips a day before Micron reports quarterly earnings."
+    },
+    {
+     "term": "пожар",
+     "v": "cwiVfLDwj08",
+     "story": "A fire and explosion at LyondellBasell's petrochemical plant in Channelview, near Houston, led to shelter-in-place orders."
+    },
+    {
+     "term": "warren buffett fortuna testamento",
+     "v": "V-lsRL8YOCE",
+     "story": "Warren Buffett's will was made public, showing how his fortune is split among his children, charities, employees and others."
+    },
+    {
+     "term": "bill c-39",
+     "v": "3BvSfGYlOPU",
+     "story": "Canada's Senate passed Prime Minister Mark Carney's major projects bill, C-39, without amendments, making it law."
+    },
+    {
+     "term": "gemini titanium",
+     "v": "HMKRscKhkBc",
+     "story": "Google unveiled Gemini Titanium, a gated AI model built for cyber defense."
+    },
+    {
+     "term": "grand theft auto vi",
+     "v": "aDPQYPnM2To",
+     "story": "Players are digging into Grand Theft Auto VI, from its cost to hidden details and Rockstar’s responses."
+    },
+    {
+     "term": "avión",
+     "v": "JI9VTi6sQg4",
+     "story": "A plane being towed struck another aircraft on the ground at New York's JFK Airport, injuring three people."
+    },
+    {
+     "term": "mcconnell",
+     "v": "2ueJD7zIC98",
+     "story": "The Senate unveiled Mitch McConnell's official portrait as the retiring Republican leader gave farewell remarks."
+    },
+    {
+     "term": "azioni stellantis",
+     "v": "ersFp1apUa8",
+     "story": "Stellantis shares fell about 10 percent in Milan as the automaker's sales slump and supplier payment delays deepened its crisis."
+    },
+    {
+     "term": "nvidia",
+     "v": "1FQdG7VI1SI",
+     "story": "New York Attorney General Letitia James opened an investigation into Nvidia over CEO Jensen Huang's affairs and Megaspeed dealings, after Huang told lawmakers about more affairs with foreign women."
+    },
+    {
+     "term": "siria",
+     "v": "VENWy-Bp560",
+     "story": "An Israeli strike that Israel called a mistake hit a UN peacekeeping post in southern Syria, killing Nepalese peacekeepers and wounding at least 12."
+    },
+    {
+     "term": "european union trade deal",
+     "v": "_tZVQdw1k3I",
+     "story": "EU governments approved signing a historic free trade agreement with India, which Prime Minister Modi signed in Brussels."
+    },
+    {
+     "term": "kim jong un",
+     "v": "jFAmCUHfB5Q",
+     "story": "Kim Jong Un opened a new factory and shopping mall near North Korea's border with China."
+    },
+    {
+     "term": "arnold dix",
+     "v": "XlZQlv5U4II",
+     "story": "An explosion at the Chinakuri coal mine near Asansol in West Bengal killed at least 17 workers and left about 40 missing, as India's Prime Minister's Office reviewed the rescue."
+    },
+    {
+     "term": "paul mashatile",
+     "v": "rgp4tPNSbF0",
+     "story": "South Africa's Deputy President Paul Mashatile led the National Day of Reconciliation, saying reconciliation can't happen while liberation heroes are dishonoured."
+    },
+    {
+     "term": "sex pistols",
+     "v": "nEw_HfiMrJw",
+     "story": "The Sex Pistols cancelled their Portsmouth show after guitarist Steve Jones was rushed to hospital."
+    },
+    {
+     "term": "abelardo de la espriella",
+     "v": "yjOs3rVrmUE",
+     "story": "Colombia's new president, Abelardo de la Espriella, broke diplomatic relations with Cuba and Nicaragua and ordered both countries' diplomats to leave. He then shortened the deadline for the Cubans; vi"
+    },
+    {
+     "term": "daniel ortega",
+     "v": "z7KeEZO7_tQ",
+     "story": "Nicaraguans are searching because of growing uncertainty about the health of President Daniel Ortega. Spanish outlets ran pieces on what would follow his death, from days of mourning to the succession"
+    },
+    {
+     "term": "luiz inácio lula da silva",
+     "v": "O2swyJb_dwc",
+     "story": "An Atlas/Bloomberg poll found that disapproval of Brazil's president, Luiz Inácio Lula da Silva, has risen to 50.5 percent, less than a month before he starts his fourth term. Other headlines say risi"
+    },
+    {
+     "term": "julio cesar mondragon cantante",
+     "v": "O-mp8rhzODk",
+     "story": "Julio César Mondragón, lead singer of the Mexican band Los Mondragón, was pushed off a stage during a show. Headlines say he suffered fractures and a possible lung injury and was taken to hospital. So"
+    }
+   ]
+  }
+ ]
+}
