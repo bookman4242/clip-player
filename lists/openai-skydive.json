@@ -1,0 +1,458 @@
+{
+ "title": "OpenAI Skydive: top 30 by estimated likes, past 24 hours (Dec 16–17, 2026)",
+ "pulled_at": "2026-12-17T02:38:00Z",
+ "window_start": "2026-12-16T02:38:00Z",
+ "method": "9 YouTube search pages (upload date: today, sorted by views), 101 candidates. Likes estimated from search-page views x like rate by video type; best part estimated by video type. No video pages read.",
+ "clips": [
+  {
+   "v": "BaziSXv2xqE",
+   "s": 84,
+   "e": 134,
+   "l": "#1 OpenAI Skydive is Terrifying (SAMTIME)",
+   "g": "~16k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive is Terrifying",
+   "channel": "SAMTIME",
+   "story": "Rank 1 by estimated likes: ~16k from 398,599 views at 4% for an edited video, uploaded 8h ago. Clip 1:24–2:14: the payoff in the middle of the short video."
+  },
+  {
+   "v": "NjYIQEp_hS8",
+   "s": 414,
+   "e": 464,
+   "l": "#2 Someone Reverse Engineered ChatGPT Skydive for $0! (Samin Yasar)",
+   "g": "~3.6k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Someone Reverse Engineered ChatGPT Skydive for $0!",
+   "channel": "Samin Yasar",
+   "story": "Rank 2 by estimated likes: ~3.6k from 89,890 views at 4% for an edited video, uploaded 13h ago. Clip 6:54–7:44: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "DCxDZ84WR0U",
+   "s": 148,
+   "e": 198,
+   "l": "#3 Everything You Need to Know About Skydive in 7 Minutes (Gary Chen)",
+   "g": "~3.5k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Everything You Need to Know About Skydive in 7 Minutes",
+   "channel": "Gary Chen",
+   "story": "Rank 3 by estimated likes: ~3.5k from 100,373 views at 3.5% for an explainer video, uploaded 17h ago. Clip 2:28–3:18: the core explanation, about a third of the way in."
+  },
+  {
+   "v": "oVv3U-Sw8Rw",
+   "s": 413,
+   "e": 463,
+   "l": "#4 Creepy New AI That's With You at ALL TIMES.. (This is Crazy!) (Godrules 2 - Sons of Thunder)",
+   "g": "~3.1k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Creepy New AI That's With You at ALL TIMES.. (This is Crazy!)",
+   "channel": "Godrules 2 - Sons of Thunder",
+   "story": "Rank 4 by estimated likes: ~3.1k from 104,168 views at 3% for a commentary video, uploaded 21h ago. Clip 6:53–7:43: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "1aGWIh6ykV0",
+   "s": 290,
+   "e": 340,
+   "l": "#5 OpenAI Just Created AGI. (In the Loop AI and Yahoo Finance)",
+   "g": "~1.5k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Just Created AGI.",
+   "channel": "In the Loop AI and Yahoo Finance",
+   "story": "Rank 5 by estimated likes: ~1.5k from 48,807 views at 3% for a commentary video, uploaded 14h ago. Clip 4:50–5:40: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "VzGLdBPPlxo",
+   "s": 186,
+   "e": 236,
+   "l": "#6 OpenAI Skydive Has Already Been Reverse Engineered (DeepSeek Flash on Windows & Mac in Europe) (Zubair Lutfullah Kakakhel)",
+   "g": "~1.1k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive Has Already Been Reverse Engineered (DeepSeek Flash on Windows & Mac in Europe)",
+   "channel": "Zubair Lutfullah Kakakhel",
+   "story": "Rank 6 by estimated likes: ~1.1k from 27,437 views at 4% for an edited video, uploaded 13h ago. Clip 3:06–3:56: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "l5bhHPh-L40",
+   "s": 368,
+   "e": 418,
+   "l": "#7 Skydive Is Dead? Google Just Made Computer Control FREE (Antigravity + CUA Driver) (Brevin & KD)",
+   "g": "~830 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Skydive Is Dead? Google Just Made Computer Control FREE (Antigravity + CUA Driver)",
+   "channel": "Brevin & KD",
+   "story": "Rank 7 by estimated likes: ~830 from 20,851 views at 4% for an edited video, uploaded 12h ago. Clip 6:08–6:58: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "-pjvR6tIgMA",
+   "s": 486,
+   "e": 536,
+   "l": "#8 OpenAI’s Skydive Just Obsolete So Many Startups (Kai)",
+   "g": "~530 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI’s Skydive Just Obsolete So Many Startups",
+   "channel": "Kai",
+   "story": "Rank 8 by estimated likes: ~530 from 17,533 views at 3% for a commentary video, uploaded 11h ago. Clip 8:06–8:56: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "vinrBhsbUaE",
+   "s": 362,
+   "e": 412,
+   "l": "#9 ChatGPT Skydive Is WILD – 16 New Examples (Tech with Sahand)",
+   "g": "~470 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "ChatGPT Skydive Is WILD – 16 New Examples",
+   "channel": "Tech with Sahand",
+   "story": "Rank 9 by estimated likes: ~470 from 13,414 views at 3.5% for a list video, uploaded 17h ago. Clip 6:02–6:52: near the top pick, in the last quarter before the outro."
+  },
+  {
+   "v": "0NoopUimVs0",
+   "s": 184,
+   "e": 234,
+   "l": "#10 Freefall Review: I Tested the Free OpenAI Skydive Alternative (RainyTech)",
+   "g": "~440 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Freefall Review: I Tested the Free OpenAI Skydive Alternative",
+   "channel": "RainyTech",
+   "story": "Rank 10 by estimated likes: ~440 from 11,011 views at 4% for an edited video, uploaded 14h ago. Clip 3:04–3:54: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "e_Aj5m0U0Y4",
+   "s": 326,
+   "e": 376,
+   "l": "#11 OpenSky vs OpenAI Skydive: $0 Local AI Takes Over Your Windows PC in 309ms! (Ray Codes)",
+   "g": "~340 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenSky vs OpenAI Skydive: $0 Local AI Takes Over Your Windows PC in 309ms!",
+   "channel": "Ray Codes",
+   "story": "Rank 11 by estimated likes: ~340 from 8,458 views at 4% for an edited video, uploaded 12h ago. Clip 5:26–6:16: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "3I3YAlca58o",
+   "s": 134,
+   "e": 184,
+   "l": "#12 Someone Reverse Engineered OpenAI's NEW Skydive (freefall) (Taha El Harti | Making AI Useful)",
+   "g": "~340 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Someone Reverse Engineered OpenAI's NEW Skydive (freefall)",
+   "channel": "Taha El Harti | Making AI Useful",
+   "story": "Rank 12 by estimated likes: ~340 from 8,379 views at 4% for an edited video, uploaded 10h ago. Clip 2:14–3:04: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "0eVPC0vVNhs",
+   "s": 1103,
+   "e": 1153,
+   "l": "#13 OpenAI Skydive at MAX SPEED – My Weirdest (Most Expensive) Test! (Bijan Bowen)",
+   "g": "~300 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive at MAX SPEED – My Weirdest (Most Expensive) Test!",
+   "channel": "Bijan Bowen",
+   "story": "Rank 13 by estimated likes: ~300 from 7,390 views at 4% for an edited video, uploaded 2h ago. Clip 18:23–19:13: the max-speed test, after the setup chapters."
+  },
+  {
+   "v": "PFZY5MwMKgg",
+   "s": 589,
+   "e": 639,
+   "l": "#14 OpenAI Skydive Ran Ableton Live. I Just Told It What to Play. (Dr. Josh C. Simmons)",
+   "g": "~290 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive Ran Ableton Live. I Just Told It What to Play.",
+   "channel": "Dr. Josh C. Simmons",
+   "story": "Rank 14 by estimated likes: ~290 from 7,166 views at 4% for an edited video, uploaded 6h ago. Clip 9:49–10:39: the finished song near the end."
+  },
+  {
+   "v": "JGyYZfq8x5Y",
+   "s": 204,
+   "e": 254,
+   "l": "#15 OpenAI's Skydive Just Killed 1,000+ Startups (Alek)",
+   "g": "~220 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI's Skydive Just Killed 1,000+ Startups",
+   "channel": "Alek",
+   "story": "Rank 15 by estimated likes: ~220 from 5,548 views at 4% for an edited video, uploaded 9h ago. Clip 3:24–4:14: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "gFV1engMDMM",
+   "s": 70,
+   "e": 120,
+   "l": "#16 OpenAI's Skydive Launch: Every Major Reveal in 10 Minutes (CNET)",
+   "g": "~170 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI's Skydive Launch: Every Major Reveal in 10 Minutes",
+   "channel": "CNET",
+   "story": "Rank 16 by estimated likes: ~170 from 8,521 views at 2% for a recap video, uploaded 3h ago. Clip 1:10–2:00: the first big reveal, early in the recap."
+  },
+  {
+   "v": "RwQzoR2Ekn0",
+   "s": 601,
+   "e": 651,
+   "l": "#17 People Are Doing Insane Things With OpenAI Skydive (20+ Real Use Cases) (Duncan Rogoff | Learn Claude Code)",
+   "g": "~130 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "People Are Doing Insane Things With OpenAI Skydive (20+ Real Use Cases)",
+   "channel": "Duncan Rogoff | Learn Claude Code",
+   "story": "Rank 17 by estimated likes: ~130 from 3,736 views at 3.5% for a list video, uploaded 8h ago. Clip 10:01–10:51: near the top pick, in the last quarter before the outro."
+  },
+  {
+   "v": "PHURcA-M8a8",
+   "s": 247,
+   "e": 297,
+   "l": "#18 Think Twice Before Giving Skydive Control of Your Computer (Mark Kashef)",
+   "g": "~120 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Think Twice Before Giving Skydive Control of Your Computer",
+   "channel": "Mark Kashef",
+   "story": "Rank 18 by estimated likes: ~120 from 3,043 views at 4% for an edited video, uploaded 10h ago. Clip 4:07–4:57: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "KS-k_sj8nfE",
+   "s": 242,
+   "e": 292,
+   "l": "#19 OpenAI's SkyDive Just Brought JARVIS to Life! | upGrad (upGrad)",
+   "g": "~110 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI's SkyDive Just Brought JARVIS to Life! | upGrad",
+   "channel": "upGrad",
+   "story": "Rank 19 by estimated likes: ~110 from 4,592 views at 2.5% for a brand video, uploaded 14h ago. Clip 4:02–4:52: the core explanation, about a third of the way in."
+  },
+  {
+   "v": "XKoLKRAA2rM",
+   "s": 230,
+   "e": 280,
+   "l": "#20 OpenAI's Skydive Is a MUCH Bigger Deal Than You Think (Bryan Alcarazo)",
+   "g": "~90 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI's Skydive Is a MUCH Bigger Deal Than You Think",
+   "channel": "Bryan Alcarazo",
+   "story": "Rank 20 by estimated likes: ~90 from 2,995 views at 3% for a commentary video, uploaded 10h ago. Clip 3:50–4:40: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "Ojg2XVKV3cE",
+   "s": 153,
+   "e": 203,
+   "l": "#21 ChatGPT Skydive hands-on: StarCraft by voice, and 20% of my weekly limit in under an hour (Solostack)",
+   "g": "~46 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "ChatGPT Skydive hands-on: StarCraft by voice, and 20% of my weekly limit in under an hour",
+   "channel": "Solostack",
+   "story": "Rank 21 by estimated likes: ~46 from 1,146 views at 4% for an edited video, uploaded 16h ago. Clip 2:33–3:23: the StarCraft-by-voice demo, about a third in."
+  },
+  {
+   "v": "migGAoImBAs",
+   "s": 265,
+   "e": 315,
+   "l": "#22 OpenAI Skydive Review: OMG it's good. (Superbash (BoxminingAI))",
+   "g": "~30 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive Review: OMG it's good.",
+   "channel": "Superbash (BoxminingAI)",
+   "story": "Rank 22 by estimated likes: ~30 from 755 views at 4% for an edited video, uploaded 18h ago. Clip 4:25–5:15: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "TDtJIWD8OBM",
+   "s": 48,
+   "e": 98,
+   "l": "#23 OpenAI Skydive Is Not Enough: 10 Huge AI Drops Out Now (Mervin Praison)",
+   "g": "~27 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive Is Not Enough: 10 Huge AI Drops Out Now",
+   "channel": "Mervin Praison",
+   "story": "Rank 23 by estimated likes: ~27 from 764 views at 3.5% for a list video, uploaded 5h ago. Clip 0:48–1:38: the Skydive segment at the start of the roundup."
+  },
+  {
+   "v": "O-J3Ro12eWo",
+   "s": 191,
+   "e": 241,
+   "l": "#24 I Tested ChatGPT Skydive for 3 Hours (Here's the Truth) (Rounieee)",
+   "g": "~20 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "I Tested ChatGPT Skydive for 3 Hours (Here's the Truth)",
+   "channel": "Rounieee",
+   "story": "Rank 24 by estimated likes: ~20 from 490 views at 4% for an edited video, uploaded 11h ago. Clip 3:11–4:01: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "OxcMfdlf6kE",
+   "s": 168,
+   "e": 218,
+   "l": "#25 ChatGPT Skydive: Worth $100 a Month? (Free Open-Source Alternative) (Alex Pinchuk)",
+   "g": "~18 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "ChatGPT Skydive: Worth $100 a Month? (Free Open-Source Alternative)",
+   "channel": "Alex Pinchuk",
+   "story": "Rank 25 by estimated likes: ~18 from 440 views at 4% for an edited video, uploaded 15h ago. Clip 2:48–3:38: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "SlxHhBeWUk8",
+   "s": 533,
+   "e": 583,
+   "l": "#26 OpenAI Skydive + GPT-6.3 Astra Made a Trap Beat in FL Studio (Busy Works Beats)",
+   "g": "~13 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive + GPT-6.3 Astra Made a Trap Beat in FL Studio",
+   "channel": "Busy Works Beats",
+   "story": "Rank 26 by estimated likes: ~13 from 319 views at 4% for an edited video, uploaded 1h ago. Clip 8:53–9:43: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "F8SBluKM5DM",
+   "s": 186,
+   "e": 236,
+   "l": "#27 People Are Using Skydive + GPT 6.3 Astra To Get Rich (Brandon Carter)",
+   "g": "~8 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "People Are Using Skydive + GPT 6.3 Astra To Get Rich",
+   "channel": "Brandon Carter",
+   "story": "Rank 27 by estimated likes: ~8 from 277 views at 3% for a commentary video, uploaded 31 min ago. Clip 3:06–3:56: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "nW4AtSXdynA",
+   "s": 513,
+   "e": 563,
+   "l": "#28 OpenAI Skydive Review: 10 Use Cases I Tested Live on My Mac | Rakhi Sharma (House Of Manthan)",
+   "g": "~6 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive Review: 10 Use Cases I Tested Live on My Mac | Rakhi Sharma",
+   "channel": "House Of Manthan",
+   "story": "Rank 28 by estimated likes: ~6 from 158 views at 3.5% for a list video, uploaded 12h ago. Clip 8:33–9:23: near the top pick, in the last quarter before the outro."
+  },
+  {
+   "v": "SN6qb_k7vRc",
+   "s": 298,
+   "e": 348,
+   "l": "#29 OpenAI Skydive: 8 Insane Use Cases (26x Faster) (Khateeb Rahman)",
+   "g": "under 5 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive: 8 Insane Use Cases (26x Faster)",
+   "channel": "Khateeb Rahman",
+   "story": "Rank 29 by estimated likes: under 5 from 114 views at 3.5% for a list video, uploaded 15h ago. Clip 4:58–5:48: near the top pick, in the last quarter before the outro."
+  },
+  {
+   "v": "dW8vhSryVV4",
+   "s": 429,
+   "e": 479,
+   "l": "#30 Can You Fire Your Mouse? OpenAI Skydive Explained (Eagle Logic)",
+   "g": "under 5 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Can You Fire Your Mouse? OpenAI Skydive Explained",
+   "channel": "Eagle Logic",
+   "story": "Rank 30 by estimated likes: under 5 from 8 views at 4% for an edited video, uploaded 11h ago. Clip 7:09–7:59: the payoff of the story in the last quarter."
+  }
+ ]
+}
