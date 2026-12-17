@@ -1,0 +1,236 @@
+{
+ "note": "One entry per pull. The next pull searches from the latest pulled_at in lists/memes.json. Skip any video listed here, and skip any meme listed here unless it has a new development.",
+ "pulls": [
+  {
+   "pulled_at": "2026-12-17T05:00:00Z",
+   "window_start": "2026-12-10T05:00:00Z",
+   "stories": [
+    {
+     "term": "Evil Gotham Chess bot / “Chill Levy, it's just chess”",
+     "v": "R_DbzVz_1bo",
+     "story": "Chess.com's new 'Evil Levy' GothamChess bot became the week's meme, with its trash talk spawning 'Chill Levy, it's just chess' edits and a bot-vs-Mittens battle."
+    },
+    {
+     "term": "Kai Cenat meets the Avengers",
+     "v": "o7RZhs3tSPo",
+     "story": "Kai Cenat's livestream with Avengers: Doomsday cast members became the top meme topic of the week, with its awkward moments clipped everywhere."
+    },
+    {
+     "term": "“I love hydro” (Trump and Carney at the G20)",
+     "v": "p6tPy9aRZ0k",
+     "story": "Trump's 'I love hydro' exchange with Mark Carney at the G20 left Carney and Giorgia Meloni laughing, and the clip went viral."
+    },
+    {
+     "term": "Clavicular / looksmaxxing “frame-mog”",
+     "v": "X_KKkX4HTU4",
+     "story": "Looksmaxxing streamer Clavicular, whose 'frame-mogged' photos from an ASU frat party became a trending meme, faced 20 critics on Jubilee's Surrounded."
+    },
+    {
+     "term": "Keys O Algo / 2011 Jupiter Incident",
+     "v": "ZQg6z78mEto",
+     "story": "The fake '2011 Jupiter Incident' lore and its 'Help, the keys are chasing me… o algo' characters kept spreading into games, animations and remixes."
+    },
+    {
+     "term": "Robert Pattinson “steals every job” memes",
+     "v": "KIYWTuxjZiU",
+     "story": "After his James Bond casting, Robert Pattinson laughed off memes joking that he is taking every role in Hollywood."
+    },
+    {
+     "term": "Spotify Wrapped “audio twin”",
+     "v": "O64gRNFS014",
+     "story": "Spotify Wrapped's new 'audio twin' match became a meme this month, and SNL turned it into a sketch."
+    },
+    {
+     "term": "Avengers: Doomsday 1-star reviews",
+     "v": "m84m0H7SrHk",
+     "story": "Harsh early reviews of Avengers: Doomsday, including a 1-star rating, set off a wave of memes ahead of its release."
+    },
+    {
+     "term": "“They can't trademark Triple T”",
+     "v": "HJEWD6WwAsI",
+     "story": "A trademark fight over Tung Tung Tung Sahur, the Italian-brainrot character nicknamed Triple T, turned into memes insisting nobody can own him."
+    },
+    {
+     "term": "Talking John Dog app",
+     "v": "WCZNqcskkeg",
+     "story": "A 'Talking John Dog' app rumored to hack phones or take your money went viral, and streamers dared each other to download it."
+    },
+    {
+     "term": "“Anxiety” by Doechii is done",
+     "v": "5ucd_jSyMjQ",
+     "story": "Gotye sued Doechii for $10 million over 'Anxiety', which samples his 'Somebody That I Used to Know', and the internet declared the song's trend over."
+    },
+    {
+     "term": "Gilla (Gilla VR)",
+     "v": "FPFu8w_SD04",
+     "story": "Gilla VR, a chaotic VR game starring an ape called Gilla, flooded feeds with clips and memes."
+    },
+    {
+     "term": "MrBeast “holding people in captivity”",
+     "v": "-LzTIAnVFiw",
+     "story": "A media piece claiming MrBeast holds people 'in captivity' for his videos became a meme, and MrBeast responded to it."
+    },
+    {
+     "term": "Punch the Monkey",
+     "v": "hDp56Dxp194",
+     "story": "Punch, the baby monkey at a Japanese zoo famous for cuddling a stuffed orangutan, died at age 1, and fans mourned him with tributes and memes."
+    },
+    {
+     "term": "Milwaukee incident / “AUUGHH” / Kirkified",
+     "v": "24wYtSomqps",
+     "story": "After the Milwaukee shooter, named in videos as Kaiden Fritterer, died, an 'AUUGHH' sound tied to him was remixed on TikTok and he was 'Kirkified' in edits, which commentators criticized."
+    },
+    {
+     "term": "xQc vibe coding",
+     "v": "70QWf607Aig",
+     "story": "xQc's rage-filled attempts to 'vibe code' Roblox games with AI became a meme, with clips of his meltdowns spreading."
+    },
+    {
+     "term": "Third Option Theory (Pord, Sicnorp, pleccative numbers)",
+     "v": "Yn5ITZx22Bw",
+     "story": "'Third Option Theory', the joke that every choice hides a secret third option with made-up names like 'Pord' and 'Sicnorp' (and 'pleccative' numbers), spread into edits, animations and Sprunki OCs."
+    },
+    {
+     "term": "Ethan Klein's comeback leaks",
+     "v": "4NaQXN8zInw",
+     "story": "Ethan Klein's return to H3 was followed right away by leaked texts and files about the scandal around him, and the internet turned it into a meme."
+    },
+    {
+     "term": "“Uh, I wore a tie” Grinch edits",
+     "v": "Drez3DBUJCU",
+     "story": "Remixes of an 'Uh, I wore a tie' scene from the 2018 animated Grinch film spread across TikTok."
+    },
+    {
+     "term": "Light-up dumpling squishy",
+     "v": "lcExsZX9TLY",
+     "story": "Light-up 'dumpling' squishy toys became the viral thing to hunt for this Christmas, while doctors warned about kids burned in a squishy-toy trend."
+    },
+    {
+     "term": "“Huss huss huss” / “In this town”",
+     "v": "oqJLvQrbufs",
+     "story": "'Huss huss huss' and 'In this town we huss' became a viral sound, and after the death of the girl behind it, commentators criticized TikTok users for mocking it."
+    },
+    {
+     "term": "Glopsicle animations",
+     "v": "p1Ns6s8fFVM",
+     "story": "Short animations by the creator Glopsicle went viral on YouTube Shorts, and reaction channels piled on."
+    },
+    {
+     "term": "Patrick (Petryk) the Rabbit",
+     "v": "M-03ByNIpxw",
+     "story": "Patrick (Petryk) the Rabbit, from a Ukrainian boy's video of a rabbit ignoring his cabbage, kept spreading in edits, songs and remixes."
+    },
+    {
+     "term": "Trump dozing at the G20 (“Dozy Don”)",
+     "v": "IPtrZKZUozc",
+     "story": "Trump appearing to fall asleep at the G20 summit set off online mockery under the nickname 'Dozy Don'."
+    },
+    {
+     "term": "“Give 'em hell, Spidey”",
+     "v": "oRvwHWpgMaU",
+     "story": "'Give 'em hell, Spidey' clips tied to Avengers: Doomsday became a TikTok trend."
+    },
+    {
+     "term": "The Christmas Incident of 1990",
+     "v": "mdLigguaxwU",
+     "story": "'The Christmas Incident of 1990', an analog-horror video from The Parallel series, spread as this season's creepy holiday trend."
+    },
+    {
+     "term": "“The Monster Dances First”",
+     "v": "TRRkqUjmFY8",
+     "story": "'The Monster Dances First', a clip traced to a 1965 film, became a remix meme in funk and phonk versions."
+    },
+    {
+     "term": "Half-Life fans after The Game Awards",
+     "v": "IRlKCaVhGLU",
+     "story": "Half-Life fans' reactions to The Game Awards 2026 got their yearly meme treatment in a short animation."
+    },
+    {
+     "term": "Horror villains pick the wrong kid",
+     "v": "xJqZ_SZIWWU",
+     "story": "Short videos where horror villains 'pick the wrong kid' became a viral format that several reaction channels covered."
+    },
+    {
+     "term": "“I got so mad” trend",
+     "v": "9y3tcahpx14",
+     "story": "The 'I got so mad' trend spread on TikTok this week, and reaction channels rounded up the best posts."
+    },
+    {
+     "term": "Drawn horse meme",
+     "v": "UQCIgXtc2Oo",
+     "story": "A crudely drawn horse meme creature became the newest chaser in Garry's Mod and similar games."
+    },
+    {
+     "term": "ILLIT sampled a meme",
+     "v": "z0L80Y09uPI",
+     "story": "Fans noticed that a song by the K-pop group ILLIT quietly samples a well-known meme sound."
+    },
+    {
+     "term": "“Rubio realizing” memes",
+     "v": "V96-1-FD3hg",
+     "story": "Marco Rubio responded to the 'Rubio realizing' memes, calling them fake and naming his favorite."
+    },
+    {
+     "term": "“I hate my BF” trend",
+     "v": "gX4z7HcJxP8",
+     "story": "The 'I hate my BF' trend of mock complaints about boyfriends spread on TikTok and drew reaction videos."
+    },
+    {
+     "term": "“The American mind can't comprehend this”",
+     "v": "ouKU5iKxyX0",
+     "story": "Europeans posting 'The American mind can't comprehend this' memes about their own countries went viral."
+    },
+    {
+     "term": "“Why is everyone quitting Roblox for GTA VI?”",
+     "v": "DAC1Uo3Go_0",
+     "story": "A meme asking why everyone is quitting Roblox for GTA VI spread in many remixed versions."
+    },
+    {
+     "term": "George Bailey-maxing",
+     "v": "_8r7drpDKCo",
+     "story": "'George Bailey-maxing', a meme about living like the selfless hero of It's a Wonderful Life, caught on enough that Ben Shapiro weighed in."
+    },
+    {
+     "term": "Dario Amodei's horse Calypso",
+     "v": "PbmZz64dCJ0",
+     "story": "Anthropic CEO Dario Amodei's mention of his horse Calypso during his TIME Person of the Year coverage became a meme, including this song remix."
+    },
+    {
+     "term": "Cyriak skeleton",
+     "v": "Y4KX_uL8kXo",
+     "story": "Cyriak's bug-eyed skeleton animation resurfaced as a meme, with remixes and covers of its tune."
+    },
+    {
+     "term": "Boruto crying",
+     "v": "kzELH3bTHyw",
+     "story": "A clip of Boruto crying went from a sad anime scene to a brainrot remix meme."
+    },
+    {
+     "term": "MrBeast rizz",
+     "v": "92FXeA_kMXQ",
+     "story": "A 'MrBeast rizz' clip became a remix meme in funk, phonk and Minecraft versions."
+    },
+    {
+     "term": "Fartmaxxing",
+     "v": "scAtqjQ-3qs",
+     "story": "'Fartmaxxing', billed as the internet's weirdest trend, drew reaction videos this week."
+    },
+    {
+     "term": "“The Sherex is eating 28GB”",
+     "v": "3y6ygfaER1Q",
+     "story": "A Brazilian streamer's ShareX ('Sherex') eating 28GB of his PC's storage live on stream became a meme that crossed into US feeds."
+    },
+    {
+     "term": "Stealing Raising Cane's Elf on the Shelf",
+     "v": "Xd7L-6B9lIM",
+     "story": "People have been taking the Elf on the Shelf decorations from Raising Cane's restaurants as a holiday TikTok trend."
+    },
+    {
+     "term": "Bouncy apple trend",
+     "v": "pXklUKG2H9E",
+     "story": "The 'bouncy apple' trend, in which students bounce apples in school cafeterias, 'took over schools', per Know Your Meme."
+    }
+   ]
+  }
+ ]
+}
