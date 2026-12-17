@@ -1,8 +1,8 @@
 {
- "title": "OpenAI Skydive: top 30 by estimated likes, past 24 hours (Dec 16–17, 2026)",
+ "title": "OpenAI Skydive: top 50 by estimated likes: 30 from the past 24 hours, then 20 from the past week (Dec 14–17, 2026)",
  "pulled_at": "2026-12-17T02:38:00Z",
  "window_start": "2026-12-16T02:38:00Z",
- "method": "9 YouTube search pages (upload date: today, sorted by views), 101 candidates. Likes estimated from search-page views x like rate by video type; best part estimated by video type. No video pages read.",
+ "method": "9 YouTube search pages (upload date: today, sorted by views), 101 candidates; 30 passed. Past-week fallback: 3 more search pages (this week, sorted by views), 35 new candidates; top 20 passing added as #31-50. Likes estimated from search-page views x like rate by video type; best part estimated by video type. No video pages read.",
  "clips": [
   {
    "v": "BaziSXv2xqE",
@@ -17,7 +17,7 @@
    "term": "openai skydive",
    "title": "OpenAI Skydive is Terrifying",
    "channel": "SAMTIME",
-   "story": "Rank 1 by estimated likes: ~16k from 398,599 views at 4% for an edited video, uploaded 8h ago. Clip 1:24–2:14: the payoff in the middle of the short video."
+   "story": "Rank 1 by estimated likes: ~16k from 400,379 views at 4% for an edited video, uploaded 8h ago. Clip 1:24–2:14: the payoff in the middle of the short video."
   },
   {
    "v": "NjYIQEp_hS8",
@@ -453,6 +453,306 @@
    "title": "Can You Fire Your Mouse? OpenAI Skydive Explained",
    "channel": "Eagle Logic",
    "story": "Rank 30 by estimated likes: under 5 from 8 views at 4% for an edited video, uploaded 11h ago. Clip 7:09–7:59: the payoff of the story in the last quarter."
+  },
+  {
+   "v": "HchyMFXqvus",
+   "s": 515,
+   "e": 565,
+   "l": "#31 (past week) ChatGPT just dropped a nuke.. (Asmongold TV)",
+   "g": "~157k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "ChatGPT just dropped a nuke..",
+   "channel": "Asmongold TV",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 31 by estimated likes: ~157k from 5,235,679 views at 3% for a commentary video, uploaded 2d ago. Clip 8:35–9:25: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "PTuBIC_1tmc",
+   "s": 42,
+   "e": 92,
+   "l": "#32 (past week) Meet Skydive in ChatGPT (OpenAI)",
+   "g": "~64k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Meet Skydive in ChatGPT",
+   "channel": "OpenAI",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 32 by estimated likes: ~64k from 1,609,860 views at 4% for an edited video, uploaded 2d ago. Clip 0:42–1:32: the middle of the official launch film."
+  },
+  {
+   "v": "suIHOhNhgao",
+   "s": 487,
+   "e": 537,
+   "l": "#33 (past week) Introducing Skydive in ChatGPT: Use your computer at the speed of thought (OpenAI)",
+   "g": "~62k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+   "channel": "OpenAI",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 33 by estimated likes: ~62k from 3,086,987 views at 2% for a livestream video, uploaded Streamed 2d ago. Clip 8:07–8:57: the live Skydive demo, about a third in (a guess)."
+  },
+  {
+   "v": "nZ7w6HxRoNU",
+   "s": 462,
+   "e": 512,
+   "l": "#34 (past week) OpenAI Skydive Live Demo & Use Cases (Varun Mayya)",
+   "g": "~19k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive Live Demo & Use Cases",
+   "channel": "Varun Mayya",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 34 by estimated likes: ~19k from 472,443 views at 4% for an edited video, uploaded 1d ago. Clip 7:42–8:32: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "eDxivJuAP6k",
+   "s": 543,
+   "e": 593,
+   "l": "#35 (past week) I Tested ChatGPT's Skydive. What You Need to Know. (Nate Herk | AI Automation)",
+   "g": "~9.8k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
+   "channel": "Nate Herk | AI Automation",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 35 by estimated likes: ~9.8k from 245,086 views at 4% for an edited video, uploaded 1d ago. Clip 9:03–9:53: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "LWGo6K3vrM0",
+   "s": 413,
+   "e": 463,
+   "l": "#36 (past week) ChatGPT Skydive Is Truly Insane (How I’m Using It) (Paul J Lipsky)",
+   "g": "~9.4k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "ChatGPT Skydive Is Truly Insane (How I’m Using It)",
+   "channel": "Paul J Lipsky",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 36 by estimated likes: ~9.4k from 234,755 views at 4% for an edited video, uploaded 1d ago. Clip 6:53–7:43: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "XiEGjUuuzh8",
+   "s": 221,
+   "e": 271,
+   "l": "#37 (past week) OpenAI Just Solved Computer Use (Skydive) (Brock Mesarich | AI for Non Techies)",
+   "g": "~7.5k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Just Solved Computer Use (Skydive)",
+   "channel": "Brock Mesarich | AI for Non Techies",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 37 by estimated likes: ~7.5k from 187,023 views at 4% for an edited video, uploaded 2d ago. Clip 3:41–4:31: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "2lDQHLyMngI",
+   "s": 278,
+   "e": 328,
+   "l": "#38 (past week) ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You) (Peter Yang)",
+   "g": "~7.2k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You)",
+   "channel": "Peter Yang",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 38 by estimated likes: ~7.2k from 179,478 views at 4% for an edited video, uploaded 2d ago. Clip 4:38–5:28: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "xPQhHj4Gprw",
+   "s": 682,
+   "e": 732,
+   "l": "#39 (past week) OpenAI just dropped Skydive (I pushed it to the limits) (Max Blade)",
+   "g": "~6.5k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI just dropped Skydive (I pushed it to the limits)",
+   "channel": "Max Blade",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 39 by estimated likes: ~6.5k from 161,418 views at 4% for an edited video, uploaded 2d ago. Clip 11:22–12:12: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "B0ORCHd6VBM",
+   "s": 425,
+   "e": 475,
+   "l": "#40 (past week) ChatGPT Skydive Is Insane: OpenAI's New AI Agent Does Hours of Work in Minutes (Vaibhav Sisinty)",
+   "g": "~4.4k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "ChatGPT Skydive Is Insane: OpenAI's New AI Agent Does Hours of Work in Minutes",
+   "channel": "Vaibhav Sisinty",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 40 by estimated likes: ~4.4k from 110,953 views at 4% for an edited video, uploaded 1d ago. Clip 7:05–7:55: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "dD7GMK7azAY",
+   "s": 95,
+   "e": 145,
+   "l": "#41 (past week) xQc reacts to chatGPT's SKYDIVE Reveal! | xQc Clips (xQc Clips)",
+   "g": "~4.4k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "xQc reacts to chatGPT's SKYDIVE Reveal! | xQc Clips",
+   "channel": "xQc Clips",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 41 by estimated likes: ~4.4k from 147,234 views at 3% for a commentary video, uploaded 1d ago. Clip 1:35–2:25: the reaction to the reveal, mid-video."
+  },
+  {
+   "v": "L64Ecj1BIdM",
+   "s": 113,
+   "e": 163,
+   "l": "#42 (past week) Skydive Just Killed 3D Design and CAD (Loyal Moses)",
+   "g": "~4k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Skydive Just Killed 3D Design and CAD",
+   "channel": "Loyal Moses",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 42 by estimated likes: ~4k from 99,686 views at 4% for an edited video, uploaded 1d ago. Clip 1:53–2:43: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "8V-f9Eka0rM",
+   "s": 486,
+   "e": 536,
+   "l": "#43 (past week) It's over. ChatGPT Skydive is AGI. (Alex Finn)",
+   "g": "~3.8k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "It's over. ChatGPT Skydive is AGI.",
+   "channel": "Alex Finn",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 43 by estimated likes: ~3.8k from 125,357 views at 3% for a commentary video, uploaded 1d ago. Clip 8:06–8:56: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "ufDPeZyYPAo",
+   "s": 756,
+   "e": 806,
+   "l": "#44 (past week) Skydive: OpenAI AGAIN Killed Your Job (Ishan Sharma)",
+   "g": "~3.2k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Skydive: OpenAI AGAIN Killed Your Job",
+   "channel": "Ishan Sharma",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 44 by estimated likes: ~3.2k from 81,199 views at 4% for an edited video, uploaded 1d ago. Clip 12:36–13:26: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "HyCI00V-rDA",
+   "s": 98,
+   "e": 148,
+   "l": "#45 (past week) Steve Way + Danny Kurtzman React to Skydive in ChatGPT (OpenAI)",
+   "g": "~3k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+   "channel": "OpenAI",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 45 by estimated likes: ~3k from 74,519 views at 4% for an edited video, uploaded 2d ago. Clip 1:38–2:28: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "Tma-E96vDJE",
+   "s": 444,
+   "e": 494,
+   "l": "#46 (past week) OpenAI Skydive Is INSANE – 16 Things People Are Already Doing (Tech with Sahand)",
+   "g": "~2.7k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive Is INSANE – 16 Things People Are Already Doing",
+   "channel": "Tech with Sahand",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 46 by estimated likes: ~2.7k from 77,882 views at 3.5% for a list video, uploaded 1d ago. Clip 7:24–8:14: near the top pick, in the last quarter before the outro."
+  },
+  {
+   "v": "2YJkQ2wXHXE",
+   "s": 106,
+   "e": 156,
+   "l": "#47 (past week) OpenAI’s Skydive Is So Fast We Asked It to Slow Down (Every)",
+   "g": "~2k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI’s Skydive Is So Fast We Asked It to Slow Down",
+   "channel": "Every",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 47 by estimated likes: ~2k from 50,600 views at 4% for an edited video, uploaded 2d ago. Clip 1:46–2:36: the main demo, about 40% in, past the intro and setup."
+  },
+  {
+   "v": "9Vebs9oBbqs",
+   "s": 560,
+   "e": 610,
+   "l": "#48 (past week) OpenAI's Skydive is WILD... (Wes Roth)",
+   "g": "~2k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI's Skydive is WILD...",
+   "channel": "Wes Roth",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 48 by estimated likes: ~2k from 65,250 views at 3% for a commentary video, uploaded 1d ago. Clip 9:20–10:10: the main argument, about 30% in, past the intro."
+  },
+  {
+   "v": "Skj8yOAGEPI",
+   "s": 127,
+   "e": 177,
+   "l": "#49 (past week) OpenAI Skydive in 7 Minutes (Developers Digest)",
+   "g": "~1.4k likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "OpenAI Skydive in 7 Minutes",
+   "channel": "Developers Digest",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 49 by estimated likes: ~1.4k from 38,712 views at 3.5% for an explainer video, uploaded 1d ago. Clip 2:07–2:57: the core explanation, about a third of the way in."
+  },
+  {
+   "v": "oxTO1atwaTI",
+   "s": 1313,
+   "e": 1363,
+   "l": "#50 (past week) GPT-6.3 Astra, Skydive, and the Labs Tap the Brakes - Frontier Explorers: AI News Show (tabGeeks: Pro Tech Meets Real Life)",
+   "g": "~7 likes (est.)",
+   "official": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "label": "Meet Skydive (OpenAI)"
+   },
+   "term": "openai skydive",
+   "title": "GPT-6.3 Astra, Skydive, and the Labs Tap the Brakes - Frontier Explorers: AI News Show",
+   "channel": "tabGeeks: Pro Tech Meets Real Life",
+   "story": "Past-week fallback (the 24-hour window had only 30 passing videos), ranked within the fallback. Rank 50 by estimated likes: ~7 from 351 views at 2% for a livestream video, uploaded Streamed 1d ago. Clip 21:53–22:43: mid-stream, about a third in (a guess; long stream)."
   }
  ]
 }
