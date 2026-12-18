@@ -1,819 +1,573 @@
 {
- "title": "Trending now: one clip per subject, Dec 16, 2026",
- "pulled_at": "2026-12-17T00:10:00Z",
- "window_start": "2026-12-16T00:10:00Z",
+ "title": "Trending now: one clip per story, Dec 17, 2026 (past 24 hours)",
+ "pulled_at": "2026-12-18T03:23:31Z",
+ "window_start": "2026-12-17T03:17:00Z",
  "clips": [
   {
-   "v": "fdL9dhkCAdw",
-   "s": 240,
-   "e": 290,
-   "l": "“weather forecast snow storm”: 🔴Storm Chasers LIVE🔴OH/PA, mostly OH, Lake Effect Snow Chase! (PA Storm Trackerz)",
-   "g": "Weather",
-   "official": {
-    "url": "https://www.wpc.ncep.noaa.gov/",
-    "label": "NOAA Weather Prediction Center forecasts"
-   },
-   "term": "weather forecast snow storm",
-   "title": "🔴Storm Chasers LIVE🔴OH/PA, mostly OH, Lake Effect Snow Chase!",
-   "channel": "PA Storm Trackerz",
-   "story": "Forecasters warn that powerful storms could bring heavy rain, severe weather and snow to millions of Americans during Christmas week."
+   "v": "yiCVIT5q3Uw",
+   "s": 148,
+   "e": 198,
+   "l": "#1 “stray kids skz-replay 2026 pt.2”: Stray Kids \"Irreplaceable\" M/V (JYP Entertainment and Stray Kids) · 9,111,204 views",
+   "g": "Music",
+   "term": "stray kids skz-replay 2026 pt.2",
+   "title": "Stray Kids \"Irreplaceable\" M/V",
+   "channel": "JYP Entertainment and Stray Kids",
+   "story": "Stray Kids released SKZ-REPLAY 2026 Pt.2, a collection of the members' solo and unit songs, led by the music video for \"Irreplaceable\". K-pop outlets describe the video as a heartwarming look at bonds that cannot be replaced, and the official upload passed millions of views within a day. Other tracks from the set, including \"Want so BAD\" and a festival version of \"Side Effects\", also appeared on the group's channel. The clip is the official music video from JYP Entertainment, sung mainly in Korean, used because no English video about the release passed the rules. (The track-list detail is inferred from the channel's uploads.)"
   },
   {
-   "v": "7EHxyNogJ5U",
-   "s": 69,
-   "e": 119,
-   "l": "“star wars knights of the old republic remake”: Geoff Keighley Asked Star Wars: Knights of the Old Republic Makers To Pay After Trailer Leaked (Jason Schreier)",
-   "g": "Games",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=NmhPnuzCcqk",
-    "label": "Official announcement trailer (Star Wars)"
-   },
-   "term": "star wars knights of the old republic remake",
-   "title": "Geoff Keighley Asked Star Wars: Knights of the Old Republic Makers To Pay After Trailer Leaked",
-   "channel": "Jason Schreier",
-   "story": "The long-awaited Knights of the Old Republic remake was revealed at The Game Awards, reportedly after nearly being pulled from the show over a leak."
-  },
-  {
-   "v": "D79F5qwt7tQ",
-   "s": 28,
-   "e": 78,
-   "l": "“connections hint today”: Art plays Connections for December 16 (Rise to the Equation)",
-   "g": "Games",
-   "official": {
-    "url": "https://www.nytimes.com/games/connections",
-    "label": "Play today's Connections (NYT Games)"
-   },
-   "term": "connections hint today",
-   "title": "Art Plays Connections For Wednesday December 16",
-   "channel": "Rise to the Equation",
-   "story": "People are searching for hints and the answer to the New York Times Connections puzzle for Wednesday, December 16 (#1284)."
-  },
-  {
-   "v": "wxyt8k-BIFk",
-   "s": 94,
-   "e": 144,
-   "l": "“doomsday review”: Avengers Doomsday Movie Review (Spoiler Free) (ComicVerse)",
-   "g": "Movies & TV",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-    "label": "Avengers: Doomsday final trailer (Marvel)"
-   },
-   "term": "doomsday review",
-   "title": "Avengers Doomsday Movie Review (Spoiler Free)",
-   "channel": "ComicVerse",
-   "story": "Reviews of Marvel's Avengers: Doomsday, out December 18, are in and sharply divided, with a record-low Rotten Tomatoes score for an Avengers film."
-  },
-  {
-   "v": "-ghLm1MKsLk",
-   "s": 144,
-   "e": 194,
-   "l": "“dune 3”: I Didn't Love Dune Part 3 (penguinz0)",
-   "g": "Movies & TV",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
-    "label": "Dune: Part Three final trailer (Warner Bros.)"
-   },
-   "term": "dune 3",
-   "title": "I Didn't Love Dune Part 3",
-   "channel": "penguinz0",
-   "story": "Critics are reviewing Denis Villeneuve's Dune: Part Three, praising its visuals but questioning how much story is left on Arrakis."
-  },
-  {
-   "v": "4ZWU4xwzejY",
-   "s": 57,
-   "e": 107,
-   "l": "“pluribus season 2”: Rhea Seehorn on filming Pluribus (Jimmy Kimmel Live)",
-   "g": "Movies & TV",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=a6lzvWby9UE",
-    "label": "Pluribus official trailer (Apple TV)"
-   },
-   "term": "pluribus season 2",
-   "title": "Rhea Seehorn on Filming Pluribus, Red Carpet Mix-Up with Julia Roberts & Working with Owen Wilson",
+   "v": "l5Ohs7Hr5B8",
+   "s": 513,
+   "e": 563,
+   "l": "#2 “epstein files”: Trump Doesn’t Seem to Want the Epstein Files Released, Stands By Putin & Our Show Gets Extended (Jimmy Kimmel Live) · 2,199,616 views",
+   "g": "Politics",
+   "term": "epstein files",
+   "title": "Trump Doesn’t Seem to Want the Epstein Files Released, Stands By Putin & Our Show Gets Extended",
    "channel": "Jimmy Kimmel Live",
-   "story": "Rhea Seehorn talked about shooting season 2 of Apple TV's Pluribus and a red-carpet mix-up."
+   "story": "Congress overrode Trump's veto of the Epstein files transparency bill, making it law."
   },
   {
-   "v": "NK4EExPGSBM",
-   "s": 219,
-   "e": 269,
-   "l": "“owen wilson”: Lilli Kay on Stick, the Owen Wilson golf comedy (Welcome to the Stage)",
+   "v": "F6YRFBTfh0Q",
+   "s": 759,
+   "e": 809,
+   "l": "#3 “avengers doomsday post credit scene”: Avengers Doomsday Ending & Post Credits Explained! (ComicVerse) · 1,883,542 views",
    "g": "Movies & TV",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=m6ArXts5JPk",
-    "label": "Stick season 2 official trailer (Apple TV)"
-   },
-   "term": "owen wilson",
-   "title": "Lilli Kay on Stick and Zero finding her own path & warmth and trust for her found family",
-   "channel": "Welcome to the Stage",
-   "story": "Apple TV renewed Owen Wilson's golf comedy Stick for a third season."
+   "term": "avengers doomsday post credit scene",
+   "title": "Avengers Doomsday Ending & Post Credits Explained!",
+   "channel": "ComicVerse",
+   "story": "Avengers: Doomsday is now in theaters, opening with more than $100 million internationally on day one, and fans are searching for what its ending and Savage Land post-credits scene mean."
   },
   {
-   "v": "q-fgUCAi0Rc",
-   "s": 48,
-   "e": 98,
-   "l": "“disney plus”: Percy Jackson and the Olympians | Demigod Diaries 308 | Disney+ (Disney Plus)",
+   "v": "ClpxMRNv5eQ",
+   "s": 1056,
+   "e": 1106,
+   "l": "#4 “tossi”: Kalogeras Sisters HAIR ROUTINES (Kalogeras Sisters) · 826,301 views",
+   "g": "Lifestyle",
+   "term": "tossi",
+   "title": "Kalogeras Sisters HAIR ROUTINES",
+   "channel": "Kalogeras Sisters",
+   "story": "The Kalogeras Sisters launched Tossi, their own curl-care brand, with products priced around $22 to $24."
+  },
+  {
+   "v": "gSR4fPw9U5M",
+   "s": 123,
+   "e": 173,
+   "l": "#5 “king 2026”: KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (Musfika Music Studio (Silbori)) · 625,329 views",
    "g": "Movies & TV",
-   "term": "disney plus",
-   "title": "Percy Jackson and the Olympians | Demigod Diaries 308 | Disney+",
-   "channel": "Disney Plus",
-   "story": "Hallmark movies are coming to Disney+ and Hulu, starting with holiday titles."
+   "term": "king 2026",
+   "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+   "channel": "Musfika Music Studio (Silbori)",
+   "story": "Shah Rukh Khan's action film King released its trailer, and Indian outlets report it drew about 71.2 million views in its first 24 hours, breaking his own record. Headlines also say overseas advance bookings surged after the trailer, that some limited advance booking in India has opened, and that Hrithik Roshan praised the trailer publicly. The film is directed by Siddharth Anand. The clip is the Hindi trailer as uploaded by a music channel, not the studio's own channel, because no English video that passed the rules was found. (Booking figures are from headlines and were not checked.)"
   },
   {
-   "v": "NASh_Ak93j8",
-   "s": 57,
-   "e": 107,
-   "l": "“who won love island australia 2026”: Season 8 finale reunion recap (poison pixie)",
-   "g": "Reality TV",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=DYqLD1uFlV4",
-    "label": "A happy ending for Phoebe and Oli? (Love Island Australia)"
-   },
-   "term": "who won love island australia 2026",
-   "title": "Love island australia season 8 finale reunion recap",
-   "channel": "poison pixie",
-   "story": "Love Island Australia season 8 ended with Phoebe and Oli crowned the winners."
-  },
-  {
-   "v": "XJlwGuSHrvg",
-   "s": 54,
-   "e": 104,
-   "l": "“mark karmalita”: Tabby and Mark's salsa, Strictly semi-final reaction (Tom James Clark)",
-   "g": "Reality TV",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=D0YJXyPaVAk",
-    "label": "Tabby and Mark's semi-final salsa (BBC Strictly)"
-   },
-   "term": "mark karmalita",
-   "title": "TABBY & MARK'S SALSA! 🔥😱 | Strictly Come Dancing 2026 Semi-Final | TOM REACTS",
-   "channel": "Tom James Clark",
-   "story": "Tabby Stoecker and her pro partner Mark were the last couple eliminated from Strictly Come Dancing before the final."
-  },
-  {
-   "v": "mWASvWLIaJ0",
-   "s": 240,
-   "e": 290,
-   "l": "“ethan klein”: Ethan Klein’s Mistress Just Dropped a Nuke.. (Asmongold TV)",
-   "g": "Creators & Internet",
-   "term": "ethan klein",
-   "title": "Ethan Klein’s Mistress Just Dropped a Nuke..",
-   "channel": "Asmongold TV",
-   "story": "Former H3 Podcast intern Tamara released a 33-page statement about her affair with Ethan Klein, and his ex-co-host AB Ayad is reportedly planning legal action."
-  },
-  {
-   "v": "Q5N9L1gPSOY",
-   "s": 240,
-   "e": 290,
-   "l": "“turtleboy”: MA v AIDAN KEARNEY aka Turtleboy Bail Revocation Hearing: \"Who's Gonna Be NEXT??\" (Attorney Melanie Little)",
-   "g": "Creators & Internet",
-   "term": "turtleboy",
-   "title": "MA v AIDAN KEARNEY aka Turtleboy Bail Revocation Hearing: \"Who's Gonna Be NEXT??\"",
-   "channel": "Attorney Melanie Little",
-   "story": "A judge revoked bail and jailed blogger Aidan \"Turtleboy\" Kearney for violating the terms of his release."
-  },
-  {
-   "v": "A8wMf42YYmg",
-   "s": 156,
-   "e": 206,
-   "l": "“bill gothard”: The Duggars' mentor Bill Gothard dies (Without A Crystal Ball)",
-   "g": "Creators & Internet",
-   "term": "bill gothard",
-   "title": "Josh and Joseph Duggar's TWISTED CULT LEADER Bill Gothard Passes Away As HIS DESTRUCTION Lives ON",
-   "channel": "Without A Crystal Ball",
-   "story": "Bill Gothard, the evangelical teacher and IBLP founder linked to the Duggar family and accused of sexual harassment, has died at 92."
-  },
-  {
-   "v": "HJoLOMSG-3c",
-   "s": 240,
-   "e": 290,
-   "l": "“harry meghan refused palace rooms”: Royals freeze out Harry and Meghan (Lady Colin Campbell)",
-   "g": "Royals",
-   "official": {
-    "url": "https://sussex.com/",
-    "label": "The Sussexes' official site"
-   },
-   "term": "harry meghan refused palace rooms",
-   "title": "Harry's lies & Meghan's attacks through 3rd parties strenghten Royals' resolve to freeze them out",
-   "channel": "Lady Colin Campbell",
-   "story": "Prince Harry and Meghan were reportedly refused permission to stay at royal palaces and will spend Christmas in the US."
-  },
-  {
-   "v": "kBPA7muWrZU",
-   "s": 79,
-   "e": 129,
-   "l": "“dulles airport flights turbulence emergency”: Dulles SHUTDOWN After Two Jets Hit SEVERE TURBULENCE | \"Completely uncontrollable\" (28Left ATC)",
-   "g": "Aviation",
-   "official": {
-    "url": "https://www.flydulles.com/",
-    "label": "Washington Dulles Airport official site"
-   },
-   "term": "dulles airport flights turbulence emergency",
-   "title": "Dulles SHUTDOWN After Two Jets Hit SEVERE TURBULENCE | \"Completely uncontrollable\"",
-   "channel": "28Left ATC",
-   "story": "Several jets near Washington Dulles hit severe turbulence and declared emergencies, briefly disrupting the airport."
-  },
-  {
-   "v": "yVvvUN6RvSc",
-   "s": 63,
-   "e": 113,
-   "l": "“nathan leftenant”: Remembering Nathan Leftenant and Cameo (Musicians Reveal with Joe Kelley)",
-   "g": "Music",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=MZjAantupsA",
-    "label": "Cameo, Word Up official music video"
-   },
-   "term": "nathan leftenant",
-   "title": "Remembering Nathan Leftenant: His Life, Music & Cameo Legacy | They Were There",
-   "channel": "Musicians Reveal with Joe Kelley",
-   "story": "Nathan Leftenant, trumpeter and founding member of the funk band Cameo, has died at 73."
-  },
-  {
-   "v": "cTbak-5jLZY",
-   "s": 20,
-   "e": 70,
-   "l": "“mary berry”: Mary Berry's Christmas tipsy trifle with Miranda Hart (Mary Berry)",
-   "g": "Food",
-   "official": {
-    "url": "https://www.youtube.com/@officialmaryberry",
-    "label": "Mary Berry official channel"
-   },
-   "term": "mary berry",
-   "title": "Mary Berry’s Showstopping Christmas Tipsy Trifle with Miranda Hart",
-   "channel": "Mary Berry",
-   "story": "Mary Berry made a controversial admission about Yorkshire puddings, and the brand Aunt Bessie's responded."
-  },
-  {
-   "v": "8fE-86Zny2w",
-   "s": 20,
-   "e": 70,
-   "l": "“apple ios 27.3”: DON'T Update to iOS 27.3 Until You Turn This OFF! ⚠️ (Sal Tech iOS)",
+   "v": "GZ5yON9Bhpk",
+   "s": 1438,
+   "e": 1488,
+   "l": "#6 “anthropic / claude”: Anthropic's Big New Announcement, with CEO Dario Amodei (EXCLUSIVE) (Cleo Abram) · 385,931 views",
    "g": "Tech",
+   "term": "anthropic / claude",
+   "title": "Anthropic's Big New Announcement, with CEO Dario Amodei (EXCLUSIVE)",
+   "channel": "Cleo Abram",
+   "story": "Anthropic introduced Claude Conjectures, a trove of AI-generated biology hypotheses for scientists to test.",
    "official": {
-    "url": "https://www.apple.com/ios/",
-    "label": "Apple iOS official page"
-   },
-   "term": "apple ios 27.3",
-   "title": "DON'T Update to iOS 27.3 Until You Turn This OFF! ⚠️",
-   "channel": "Sal Tech iOS",
-   "story": "Apple released iOS 27.3 with a redesigned Health app and a fix for a flaw that could expose passwords as you type."
+    "url": "https://www.anthropic.com/",
+    "label": "Official site"
+   }
   },
   {
-   "v": "FgNNoUPlDzA",
-   "s": 74,
-   "e": 124,
-   "l": "“cabela's final store state closure”: Cabela's closing in Hazelwood, MO (GRM Adventures)",
-   "g": "Shopping",
-   "official": {
-    "url": "https://stores.cabelas.com/us/mo/hazelwood/5555-st-louis-mills-boulevard.html",
-    "label": "Cabela's Hazelwood store page"
-   },
-   "term": "cabela's final store state closure",
-   "title": "Cabela's CLOSING [Hazelwood, MO]",
-   "channel": "GRM Adventures",
-   "story": "The Cabela's at the old St. Louis Mills mall in Hazelwood, Missouri, is closing."
-  },
-  {
-   "v": "ClZ1wKLhSwk",
-   "s": 0,
-   "e": 47,
-   "l": "“lottery”: MM12152026 (MegaMillions)",
-   "g": "Money",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=ClZ1wKLhSwk",
-    "label": "Official Mega Millions drawing, Dec 15 (MegaMillions)"
-   },
-   "term": "lottery",
-   "title": "MM12152026",
-   "channel": "MegaMillions",
-   "story": "People are checking the winning Mega Millions numbers from the December 15 drawing for a $60 million jackpot."
-  },
-  {
-   "v": "fBNswL4EHAk",
-   "s": 50,
-   "e": 100,
-   "l": "“s and p 500”: Is This a Double Bottom? S&P 500 Technical Analysis (tastylive)",
-   "g": "Money",
-   "official": {
-    "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/",
-    "label": "S&P 500 official index page (S&P Dow Jones Indices)"
-   },
-   "term": "s and p 500",
-   "title": "Is This a Double Bottom? S&P 500 Technical Analysis",
-   "channel": "tastylive",
-   "story": "Stocks have swung on recession and AI fears, with the Dow and Nasdaq wiping out their 2026 gains."
-  },
-  {
-   "v": "Ikge6i3fi8Y",
-   "s": 240,
-   "e": 290,
-   "l": "“tommy robinson”: 🔴 LIVE | Tommy Robinson Faces Sentencing – A Fight for Freedom & Justice | UTK Media (Tommy Robinson)",
+   "v": "X-3UUJpD09U",
+   "s": 501,
+   "e": 551,
+   "l": "#7 “prime”: Can Andy Cancel the Election? Abolish the Lords? (BlackBeltBarrister) · 335,549 views",
    "g": "Politics",
-   "term": "tommy robinson",
-   "title": "🔴 LIVE | Tommy Robinson Faces Sentencing – A Fight for Freedom & Justice | UTK Media",
-   "channel": "Tommy Robinson",
-   "story": "UK activist Tommy Robinson was given a suspended sentence for a campaign of harassment against journalists."
+   "term": "prime",
+   "title": "Can Andy Cancel the Election? Abolish the Lords?",
+   "channel": "BlackBeltBarrister",
+   "story": "UK Prime Minister Andy Burnham announced a plan to replace the House of Lords with an elected senate."
   },
   {
-   "v": "1LABT4bgVKo",
-   "s": 137,
-   "e": 187,
-   "l": "“national grid”: Britain's power grid will fail next year (Nick Dixon)",
+   "v": "hKG-08KsSAE",
+   "s": 5474,
+   "e": 5524,
+   "l": "#8 “china”: Commerce Secretary Howard Lutnick testifies before Senate (C-SPAN) · 274,092 views",
    "g": "Politics",
-   "official": {
-    "url": "https://www.nationalgrid.com/",
-    "label": "National Grid official site"
-   },
-   "term": "national grid",
-   "title": "Britain's Power Grid Will Fail Next Year",
-   "channel": "Nick Dixon",
-   "story": "Britain's National Grid faces blackout warnings after reports of another grid collapse."
+   "term": "china",
+   "title": "Commerce Secretary Howard Lutnick testifies before Senate",
+   "channel": "C-SPAN",
+   "story": "Commerce Secretary Howard Lutnick told senators he expects Alice Huang to be indicted very soon."
   },
   {
-   "v": "ykHbSQXjgDU",
-   "s": 240,
-   "e": 290,
-   "term": "survivor",
-   "g": "Reality TV",
-   "title": "Survivor - Ranking Every Player PART 16 (10-1)",
-   "channel": "TheMeranianReview",
-   "official": {
-    "url": "https://www.cbs.com/shows/survivor/",
-    "label": "Survivor official page (CBS)"
-   },
-   "l": "“survivor”: Survivor - Ranking Every Player PART 16 (10-1) (TheMeranianReview)",
-   "story": "Survivor 51 is heading into its finale, with host Jeff Probst discussing the show's 'open era' and a coin-flip controversy."
-  },
-  {
-   "v": "Yq1CdBRpu8E",
-   "s": 120,
-   "e": 170,
-   "term": "justin trudeau",
-   "g": "Celebrities",
-   "title": "Tea With Justin Trudeau",
-   "channel": "A Mug Of Life",
-   "l": "“justin trudeau”: Tea With Justin Trudeau (A Mug Of Life)",
-   "story": "Former Canadian prime minister Justin Trudeau talked publicly about falling for Katy Perry and what makes their relationship work."
-  },
-  {
-   "v": "0fNShsGIhhc",
-   "s": 240,
-   "e": 290,
-   "term": "beast games",
-   "g": "Reality TV",
-   "title": "LONY LUXEMBOURG REACTS TO THE 3 BEAST GAMES EPISODES",
-   "channel": "LonyLuxembourg VODs",
-   "l": "“beast games”: LONY LUXEMBOURG REACTS TO THE 3 BEAST GAMES EPISODES (LonyLuxembourg VODs)",
-   "story": "MrBeast's Beast Games returned for season 3 with a big twist at the end of its first episode."
-  },
-  {
-   "v": "gQ7L3OqshBU",
-   "s": 20,
-   "e": 70,
-   "term": "sam altman",
-   "g": "Movies & TV",
-   "title": "Andrew Garfield on Golden Globe nominations, portraying Sam Altman in 'Artificial'",
-   "channel": "AP Archive",
-   "l": "“sam altman”: Andrew Garfield on Golden Globe nominations, portraying Sam Altman in 'Artificial' (AP Archive)",
-   "official": {
-    "url": "https://www.youtube.com/watch?v=rX2hAXEXt5w",
-    "label": "Artificial official clip (NEON)"
-   },
-   "story": "Andrew Garfield earned a Golden Globe nomination for playing OpenAI's Sam Altman in the new film Artificial."
-  },
-  {
-   "v": "z0NAy24Pa3U",
-   "s": 46,
-   "e": 96,
-   "term": "castro",
-   "g": "Movies & TV",
-   "title": "Killing Castro (2026) - Wasteland Film Review",
-   "channel": "The Wasteland Reviewer",
-   "l": "“castro”: Killing Castro (2026) - Wasteland Film Review (The Wasteland Reviewer)",
-   "story": "The new film Killing Castro, about plots to assassinate Fidel Castro, is out and being reviewed."
-  },
-  {
-   "v": "PdsH5UWTePs",
+   "v": "0VV4ioVUtcU",
    "s": 0,
-   "e": 58,
-   "term": "apple tv",
-   "g": "Movies & TV",
-   "title": "Neuromancer — Introducing Bridge | Official Teaser | Apple TV",
-   "channel": "Apple TV",
-   "l": "“apple tv”: Neuromancer — Introducing Bridge | Official Teaser | Apple TV (Apple TV)",
-   "story": "Apple TV released a new teaser for its Neuromancer series, based on William Gibson's novel."
-  },
-  {
-   "v": "GtCk3F-Hg0Q",
-   "s": 0,
-   "e": 31,
-   "term": "harry potter",
-   "g": "Movies & TV",
-   "title": "Harry Potter and the Philosopher’s Stone | Christmas TV Spot (2026) | HBO Max",
-   "channel": "The Seventh Door",
-   "l": "“harry potter”: Harry Potter and the Philosopher’s Stone | Christmas TV Spot (2026) | HBO Max (The Seventh Door)",
-   "story": "HBO's Harry Potter series held its world premiere in London, where transgender rights activists staged a protest."
-  },
-  {
-   "v": "G5mtxVMTwwk",
-   "s": 125,
-   "e": 175,
-   "term": "silver palace redeem code",
+   "e": 50,
+   "l": "#9 “steam games on sale”: Steam Winter Sale 2026: Official Trailer (Steam) · 255,536 views",
    "g": "Games",
-   "title": "[Silver Palace] They Just Made Rerolling EASIER!? All Codes + Banner Schedules Until FEB 2027",
-   "channel": "Coffee : Loki",
-   "l": "“silver palace redeem code”: [Silver Palace] They Just Made Rerolling EASIER!? All Codes + Banner Schedules Until FEB 2027 (Coffee : Loki)",
-   "story": "The new mystery game Silver Palace just launched, and players are looking for tips and redeem codes."
-  },
-  {
-   "v": "VK9uISl0nsw",
-   "s": 59,
-   "e": 109,
-   "term": "half punch codes",
-   "g": "Games",
-   "title": "ALL WORKING HALF PUNCH CODES ROBLOX - All New Half Punch Codes 2026!",
-   "channel": "ItsChalls",
-   "l": "“half punch codes”: ALL WORKING HALF PUNCH CODES ROBLOX - All New Half Punch Codes 2026! (ItsChalls)",
-   "story": "Players of the Roblox game Half Punch are looking for the latest token codes."
-  },
-  {
-   "v": "cn48ZpDjQUM",
-   "s": 0,
-   "e": 58,
-   "term": "bts",
-   "g": "Music",
-   "title": "[PREVIEW] BTS WORLD TOUR ‘ARIRANG’ IN NEW JERSEY SPOT",
-   "channel": "BANGTANTV",
-   "l": "“bts”: [PREVIEW] BTS WORLD TOUR ‘ARIRANG’ IN NEW JERSEY SPOT (BANGTANTV)",
-   "story": "BTS's ARIRANG world tour reached Singapore, with festivities set up across 10 locations in the city."
-  },
-  {
-   "v": "IgsLMzce01g",
-   "s": 240,
-   "e": 290,
-   "term": "influenza",
-   "g": "Health",
-   "title": "Am so sick  guys please  pray for me 💯 fighting this flu🙏🙏",
-   "channel": "LIFE WITH COLLA",
-   "l": "“influenza”: Am so sick  guys please  pray for me 💯 fighting this flu🙏🙏 (LIFE WITH COLLA)",
+   "term": "steam games on sale",
+   "title": "Steam Winter Sale 2026: Official Trailer",
+   "channel": "Steam",
+   "story": "Steam's Winter Sale 2026 has started, with deep discounts across its store.",
    "official": {
-    "url": "https://www.cdc.gov/flu/",
-    "label": "CDC flu information"
-   },
-   "story": "Flu cases are climbing to high levels heading into the holidays."
+    "url": "https://store.steampowered.com/",
+    "label": "Official site"
+   }
   },
   {
-   "v": "Kh6obfESytU",
-   "s": 79,
-   "e": 129,
-   "term": "supermoon",
-   "g": "Science",
-   "title": "Solstice, Largest Supermoon and Last Full Moon of 2026",
-   "channel": "EarthSky",
-   "l": "“supermoon”: Solstice, Largest Supermoon and Last Full Moon of 2026 (EarthSky)",
-   "official": {
-    "url": "https://science.nasa.gov/moon/",
-    "label": "NASA Moon"
-   },
-   "story": "The Christmas Eve full moon will be the biggest supermoon of 2026, and people want to know how big and bright it will really look."
+   "v": "qSsHT0kk6zM",
+   "s": 2533,
+   "e": 2583,
+   "l": "#10 “iran”: Trump Vetoes New Epstein Files Bill | Iran Says Two Tankers Hit Mines in the Strait of Hormuz 📱 (Mike Ball) · 149,953 views",
+   "g": "World",
+   "term": "iran",
+   "title": "Trump Vetoes New Epstein Files Bill | Iran Says Two Tankers Hit Mines in the Strait of Hormuz 📱",
+   "channel": "Mike Ball",
+   "story": "A record eight oil tankers were hit in the Strait of Hormuz in a single day, Iran says some struck mines, and oil prices jumped."
   },
   {
-   "v": "ldYhmF7-GF4",
-   "s": 0,
-   "e": 57,
-   "term": "xiaomi redmi note 18",
-   "g": "Tech",
-   "title": "Redmi Note 18 Pro Max Official Teaser - IT's finally HERE",
-   "channel": "SHADAT'S DAYOUT",
-   "l": "“xiaomi redmi note 18”: Redmi Note 18 Pro Max Official Teaser - IT's finally HERE (SHADAT'S DAYOUT)",
-   "official": {
-    "url": "https://www.mi.com/global/",
-    "label": "Xiaomi official site"
-   },
-   "story": "Xiaomi's Redmi Note 18 series, including a Pro Max model, is set to launch next week."
-  },
-  {
-   "v": "adRq-QCj25s",
-   "s": 20,
-   "e": 70,
-   "term": "landman season 3",
-   "g": "Movies & TV",
-   "title": "Landman | Catch Up Before Season 3 Returns in 2027 | Paramount+",
-   "channel": "Paramount Plus",
-   "l": "“landman season 3”: Landman | Catch Up Before Season 3 Returns in 2027 | Paramount+ (Paramount Plus)",
-   "official": {
-    "url": "https://www.paramountplus.com/shows/landman/",
-    "label": "Landman on Paramount+"
-   },
-   "story": "Paramount+ released first-look photos for season 3 of Taylor Sheridan's oil-industry drama Landman, returning in early 2027."
-  },
-  {
-   "v": "ti6l6I9gAHM",
-   "s": 0,
-   "e": 51,
-   "term": "existing homeowners housing market 2027",
-   "g": "Money",
-   "title": "5 Twin Cities Real Estate Predictions for 2027",
-   "channel": "The John Schuster Group",
-   "l": "“existing homeowners housing market 2027”: 5 Twin Cities Real Estate Predictions for 2027 (The John Schuster Group)",
-   "story": "Homebuilders warn that a frozen housing market, with existing owners staying put, could weigh on the 2027 economy."
-  },
-  {
-   "g": "Weather",
-   "term": "el niño",
-   "story": "Forecasters say a strengthening El Niño is reshaping the outlook for Christmas weather and the coming winter.",
-   "official": {
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/",
-    "label": "NOAA El Niño advisory"
-   },
-   "v": "EN8cHMc7EoM",
-   "s": 111,
-   "e": 161,
-   "title": "Super El Niño Just Changed My Christmas Forecast...",
-   "channel": "Max Velocity - Severe Weather Center",
-   "l": "“el niño”: Super El Niño Just Changed My Christmas Forecast... (Max Velocity - Severe Weather Center)"
-  },
-  {
-   "g": "Politics",
-   "term": "asesinato",
-   "story": "Minnesota prosecutors charged a federal immigration agent with murder in the fatal shooting of ICU nurse Alex Pretti in Minneapolis.",
-   "v": "ee7D7FkaOrM",
-   "s": 184,
-   "e": 234,
-   "title": "Minnesota AG Files MURDER CHARGES Against ICE Agent for Pretti Murder!",
-   "channel": "Legal AF",
-   "l": "“asesinato”: Minnesota AG Files MURDER CHARGES Against ICE Agent for Pretti Murder! (Legal AF)"
-  },
-  {
-   "g": "Money",
-   "term": "マイクロン 決算",
-   "story": "Apple and Micron announced an $8.5 billion deal for US-made memory chips a day before Micron reports quarterly earnings.",
-   "official": {
-    "url": "https://investors.micron.com/",
-    "label": "Micron investor relations"
-   },
-   "v": "ys_sOlP1psc",
-   "s": 240,
-   "e": 290,
-   "title": "CHIP STOCKS STAGE MAJOR COMEBACK! 🚨 Micron Surges 6% On Apple Deal, AMD Rallies | Stock Market Live",
-   "channel": "TraderTV Live",
-   "l": "“マイクロン 決算”: CHIP STOCKS STAGE MAJOR COMEBACK! 🚨 Micron Surges 6% On Apple Deal, AMD Rallies | Stock Market Live (TraderTV Live)"
-  },
-  {
-   "g": "Accidents",
-   "term": "пожар",
-   "story": "A fire and explosion at LyondellBasell's petrochemical plant in Channelview, near Houston, led to shelter-in-place orders.",
-   "official": {
-    "url": "https://www.lyondellbasell.com/",
-    "label": "LyondellBasell"
-   },
-   "v": "cwiVfLDwj08",
-   "s": 240,
-   "e": 290,
-   "title": "🔴 BREAKING: EXPLOSION at Texas Chemical Plant, MASSIVE FIRE Near Houston",
+   "v": "vjk5w-ttypY",
+   "s": 1364,
+   "e": 1414,
+   "l": "#11 “maplewood mall”: Reported SHOTS FIRED! Police SWARM Minnesota’s Maplewood Mall After Reports of Gunfire (iCkEdMeL) · 147,728 views",
+   "g": "Crime & Law",
+   "term": "maplewood mall",
+   "title": "Reported SHOTS FIRED! Police SWARM Minnesota’s Maplewood Mall After Reports of Gunfire",
    "channel": "iCkEdMeL",
-   "l": "“пожар”: 🔴 BREAKING: EXPLOSION at Texas Chemical Plant, MASSIVE FIRE Near Houston (iCkEdMeL)"
+   "story": "Maplewood Mall in Minnesota was evacuated after a shooting injured one person, and police searched for a suspect."
   },
   {
-   "g": "Money",
-   "term": "warren buffett fortuna testamento",
-   "story": "Warren Buffett's will was made public, showing how his fortune is split among his children, charities, employees and others.",
-   "official": {
-    "url": "https://www.berkshirehathaway.com/",
-    "label": "Berkshire Hathaway"
-   },
-   "v": "V-lsRL8YOCE",
-   "s": 64,
-   "e": 114,
-   "title": "Did Warren Buffett Leave His Kids TOO LITTLE? JBP REACTS To $160B Will | Joe Budden Podcast Clips",
-   "channel": "Joe Budden Podcast Reactions",
-   "l": "“warren buffett fortuna testamento”: Did Warren Buffett Leave His Kids TOO LITTLE? JBP REACTS To $160B Will | Joe Budden Podcast Clips (Joe Budden Podcast Reactions)"
+   "v": "OQYU5doq62E",
+   "s": 101,
+   "e": 151,
+   "l": "#12 “amazon”: BREAKING: NYC Council passes delivery bill targeting Amazon (Fox Business) · 144,029 views",
+   "g": "Business",
+   "term": "amazon",
+   "title": "BREAKING: NYC Council passes delivery bill targeting Amazon",
+   "channel": "Fox Business",
+   "story": "The New York City Council passed the Delivery Protection Act for Amazon delivery drivers, 41 to 8."
   },
   {
-   "g": "Politics",
-   "term": "bill c-39",
-   "story": "Canada's Senate passed Prime Minister Mark Carney's major projects bill, C-39, without amendments, making it law.",
-   "official": {
-    "url": "https://www.parl.ca/legisinfo/",
-    "label": "LEGISinfo, Parliament of Canada"
-   },
-   "v": "3BvSfGYlOPU",
-   "s": 25,
-   "e": 75,
-   "title": "BREAKING: Bill C-39, with no new changes, is now Canadian law. The fight starts now.",
-   "channel": "Rachel Gilmore",
-   "l": "“bill c-39”: BREAKING: Bill C-39, with no new changes, is now Canadian law. The fight starts now. (Rachel Gilmore)"
+   "v": "H6oRL6tjvmo",
+   "s": 619,
+   "e": 669,
+   "l": "#13 “jessica biel”: All the Times Justin Timberlake Whined and Complained in His New Doc (Megyn Kelly) · 140,174 views",
+   "g": "Music",
+   "term": "jessica biel",
+   "title": "All the Times Justin Timberlake Whined and Complained in His New Doc",
+   "channel": "Megyn Kelly",
+   "story": "In a new documentary, Justin Timberlake says he feels Britney Spears weaponized her abortion story against him."
   },
   {
-   "g": "Tech",
-   "term": "gemini titanium",
-   "story": "Google unveiled Gemini Titanium, a gated AI model built for cyber defense.",
-   "official": {
-    "url": "https://deepmind.google/",
-    "label": "Google DeepMind"
-   },
-   "v": "HMKRscKhkBc",
-   "s": 41,
-   "e": 91,
-   "title": "Gemini Titanium is here !",
-   "channel": "Data Science in your pocket",
-   "l": "“gemini titanium”: Gemini Titanium is here ! (Data Science in your pocket)"
-  },
-  {
-   "g": "Games",
-   "term": "grand theft auto vi",
-   "story": "Players are digging into Grand Theft Auto VI, from its cost to hidden details and Rockstar’s responses.",
-   "official": {
-    "url": "https://www.rockstargames.com/VI",
-    "label": "Rockstar Games: Grand Theft Auto VI"
-   },
-   "v": "aDPQYPnM2To",
-   "s": 105,
-   "e": 155,
-   "title": "GTA 6 Has Details You Would Never Notice...",
-   "channel": "TGG",
-   "l": "“grand theft auto vi”: GTA 6 Has Details You Would Never Notice... (TGG)"
-  },
-  {
-   "g": "Aviation",
-   "term": "avión",
-   "story": "A plane being towed struck another aircraft on the ground at New York's JFK Airport, injuring three people.",
-   "official": {
-    "url": "https://www.jfkairport.com/",
-    "label": "JFK Airport"
-   },
-   "v": "JI9VTi6sQg4",
-   "s": 44,
-   "e": 94,
-   "title": "How Did Two Planes Collide on the Ground at JFK?",
-   "channel": "Kennedy Steve",
-   "l": "“avión”: How Did Two Planes Collide on the Ground at JFK? (Kennedy Steve)"
-  },
-  {
-   "g": "Politics",
-   "term": "mcconnell",
-   "story": "The Senate unveiled Mitch McConnell's official portrait as the retiring Republican leader gave farewell remarks.",
-   "official": {
-    "url": "https://www.mcconnell.senate.gov/",
-    "label": "Senator Mitch McConnell"
-   },
-   "v": "2ueJD7zIC98",
-   "s": 65,
-   "e": 115,
-   "title": "HARD TO WATCH: McConnell Looks TERRIFIED as He Stumbles Through Tribute to Susan Collins",
-   "channel": "Jesse Dollemore",
-   "l": "“mcconnell”: HARD TO WATCH: McConnell Looks TERRIFIED as He Stumbles Through Tribute to Susan Collins (Jesse Dollemore)"
-  },
-  {
-   "g": "Money",
-   "term": "azioni stellantis",
-   "story": "Stellantis shares fell about 10 percent in Milan as the automaker's sales slump and supplier payment delays deepened its crisis.",
-   "official": {
-    "url": "https://www.stellantis.com/en/investors",
-    "label": "Stellantis investors"
-   },
-   "v": "ersFp1apUa8",
-   "s": 71,
-   "e": 121,
-   "title": "Stellantis is in SERIOUS TROUBLE | CDJR Dealers CAN'T SELL ANY CARS",
-   "channel": "CarEdge",
-   "l": "“azioni stellantis”: Stellantis is in SERIOUS TROUBLE | CDJR Dealers CAN'T SELL ANY CARS (CarEdge)"
-  },
-  {
-   "v": "1FQdG7VI1SI",
-   "s": 240,
-   "e": 290,
-   "g": "Tech",
-   "term": "nvidia",
-   "title": "The Smoking Gun That Could Bring Down Jensen Huang",
-   "channel": "Prof G Markets",
-   "story": "New York Attorney General Letitia James opened an investigation into Nvidia over CEO Jensen Huang's affairs and Megaspeed dealings, after Huang told lawmakers about more affairs with foreign women.",
-   "l": "“nvidia”: The Smoking Gun That Could Bring Down Jensen Huang (Prof G Markets)"
-  },
-  {
-   "v": "VENWy-Bp560",
-   "s": 52,
-   "e": 102,
-   "g": "Politics",
-   "term": "siria",
-   "title": "Breaking News: Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-   "channel": "Al Jazeera English",
-   "story": "An Israeli strike that Israel called a mistake hit a UN peacekeeping post in southern Syria, killing Nepalese peacekeepers and wounding at least 12.",
-   "l": "“siria”: Breaking News: Israeli military ‘inadvertently’ fires on UN facility in southern Syria (Al Jazeera English)",
-   "official": {
-    "url": "https://peacekeeping.un.org/en/mission/undof",
-    "label": "UN Disengagement Observer Force (UNDOF)"
-   }
-  },
-  {
-   "v": "_tZVQdw1k3I",
-   "s": 88,
-   "e": 138,
-   "g": "Money",
-   "term": "european union trade deal",
-   "title": "Who is really behind the massive EU-India trade deal? | DW News",
-   "channel": "DW News",
-   "story": "EU governments approved signing a historic free trade agreement with India, which Prime Minister Modi signed in Brussels.",
-   "l": "“european union trade deal”: Who is really behind the massive EU-India trade deal? | DW News (DW News)",
-   "official": {
-    "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en",
-    "label": "European Commission: EU–India trade"
-   }
-  },
-  {
-   "v": "jFAmCUHfB5Q",
-   "s": 23,
-   "e": 73,
-   "g": "Politics",
-   "term": "kim jong un",
-   "title": "North Korea's Kim Jong Un Opens Vegetable Factory and Shopping Mall Near Chinese Border | AC1B",
-   "channel": "DRM News",
-   "story": "Kim Jong Un opened a new factory and shopping mall near North Korea's border with China.",
-   "l": "“kim jong un”: North Korea's Kim Jong Un Opens Vegetable Factory and Shopping Mall Near Chinese Border | AC1B (DRM News)"
-  },
-  {
-   "v": "XlZQlv5U4II",
-   "s": 109,
-   "e": 159,
-   "g": "Accidents",
-   "term": "arnold dix",
-   "title": "Asansol Coal Mine Blast: 18 Dead, Missing Persons May Rise to 60, Says Suvendu Adhikari",
-   "channel": "The Tribune",
-   "story": "An explosion at the Chinakuri coal mine near Asansol in West Bengal killed at least 17 workers and left about 40 missing, as India's Prime Minister's Office reviewed the rescue.",
-   "l": "“arnold dix”: Asansol Coal Mine Blast: 18 Dead, Missing Persons May Rise to 60, Says Suvendu Adhikari (The Tribune)"
-  },
-  {
-   "v": "rgp4tPNSbF0",
-   "s": 240,
-   "e": 290,
-   "g": "Politics",
-   "term": "paul mashatile",
-   "title": "LIVE | DEPUTY PRESIDENT PAUL MASHATILE ADDRESSES NATIONAL DAY OF RECONCILIATION | 16 DEC 2026",
-   "channel": "MDNtv",
-   "story": "South Africa's Deputy President Paul Mashatile led the National Day of Reconciliation, saying reconciliation can't happen while liberation heroes are dishonoured.",
-   "l": "“paul mashatile”: LIVE | DEPUTY PRESIDENT PAUL MASHATILE ADDRESSES NATIONAL DAY OF RECONCILIATION | 16 DEC 2026 (MDNtv)",
-   "official": {
-    "url": "https://www.thepresidency.gov.za/",
-    "label": "The Presidency of South Africa"
-   }
-  },
-  {
-   "v": "nEw_HfiMrJw",
+   "v": "d7-AJEbjsPE",
    "s": 0,
-   "e": 58,
+   "e": 46,
+   "l": "#14 “政策金利とは”: 12/17/2026 BOJ interest rate hike ns03 (テレ東BIZ ダイジェスト) · 128,371 views",
+   "g": "Business",
+   "term": "政策金利とは",
+   "title": "12/17/2026 BOJ interest rate hike ns03",
+   "channel": "テレ東BIZ ダイジェスト",
+   "story": "Japanese searchers asked what the policy interest rate is after the Bank of Japan decided to raise its policy rate to 1.5 percent. Japanese headlines say it is the third hike within a single year, the first time that has happened in 37 years. Coverage before the decision expected the move and discussed what it means for borrowing costs, mortgages and the yen; some crypto and markets channels tied it to Bitcoin's moves. The clip comes from a Japanese TV business channel, because no English video that passed the rules was found. (Effects on loans and the yen are inferred from headlines, not stated in the clip.)"
+  },
+  {
+   "v": "LtlwHC_IEIo",
+   "s": 341,
+   "e": 391,
+   "l": "#15 “dune 3”: How Hans Zimmer Created the Score for 'Dune: Part Three' | Vanity Fair (Vanity Fair) · 124,298 views",
+   "g": "Movies & TV",
+   "term": "dune 3",
+   "title": "How Hans Zimmer Created the Score for 'Dune: Part Three' | Vanity Fair",
+   "channel": "Vanity Fair",
+   "story": "Denis Villeneuve's Dune: Part Three opened in theaters, and Hans Zimmer has said he has no ideas left after scoring the trilogy."
+  },
+  {
+   "v": "dFEX6D8tTYM",
+   "s": 0,
+   "e": 50,
+   "l": "#16 “hacker”: Canadian officials find plane from U.S. amid search for missing NH pilot (WCVB Channel 5 Boston) · 85,578 views",
+   "g": "Crime & Law",
+   "term": "hacker",
+   "title": "Canadian officials find plane from U.S. amid search for missing NH pilot",
+   "channel": "WCVB Channel 5 Boston",
+   "story": "A missing New Hampshire pilot with a history of hacking and passport fraud has left the U.S., police say, and Canadian officials found his plane."
+  },
+  {
+   "v": "F38P1gD8Msc",
+   "s": 275,
+   "e": 325,
+   "l": "#17 “محطة توليد الكهرباء بجازان”: Houthis Strike JAZAN POWER PLANT In Big Blow To Saudi Days After Riyadh Attack As Yemen War Rages (Times Now) · 78,534 views",
+   "g": "World",
+   "term": "محطة توليد الكهرباء بجازان",
+   "title": "Houthis Strike JAZAN POWER PLANT In Big Blow To Saudi Days After Riyadh Attack As Yemen War Rages",
+   "channel": "Times Now",
+   "story": "Yemen's Houthis struck a power plant in Jazan, Saudi Arabia, and Saudi officials described the damage."
+  },
+  {
+   "v": "IlpmZn7Fh8A",
+   "s": 502,
+   "e": 552,
+   "l": "#18 “vladimir putin”: Update from Ukraine | This Is Serious! Russia Is Preparing for a Much Bigger War! (Denys Davydov) · 65,362 views",
+   "g": "World",
+   "term": "vladimir putin",
+   "title": "Update from Ukraine | This Is Serious! Russia Is Preparing for a Much Bigger War!",
+   "channel": "Denys Davydov",
+   "story": "Putin ordered an expansion of military infrastructure near NATO's borders as Russia builds up along the Finnish frontier."
+  },
+  {
+   "v": "KcHVSRp4jzk",
+   "s": 3042,
+   "e": 3092,
+   "l": "#19 “mu stock”: THE MARKETS ARE GREEN, MICRON Q3 2026 EARNINGS LIVE | MARKET CLOSE (Amit Kukreja) · 55,689 views",
+   "g": "Business",
+   "term": "mu stock",
+   "title": "THE MARKETS ARE GREEN, MICRON Q3 2026 EARNINGS LIVE | MARKET CLOSE",
+   "channel": "Amit Kukreja",
+   "story": "Micron beat earnings expectations with revenue more than quadrupling, but its stock still slipped after the report."
+  },
+  {
+   "v": "VLfm_AbOSuQ",
+   "s": 0,
+   "e": 50,
+   "l": "#20 “kevin hart / jumanji”: JUMANJI : Open World | New Trailer (The Rock) · 43,268 views",
+   "g": "Movies & TV",
+   "term": "kevin hart / jumanji",
+   "title": "JUMANJI : Open World | New Trailer",
+   "channel": "The Rock",
+   "story": "Dwayne Johnson, Jack Black and Kevin Hart premiered Jumanji: Open World in Los Angeles, paying tribute to Robin Williams, and a new trailer dropped."
+  },
+  {
+   "v": "NR3tqY8JjuA",
+   "s": 161,
+   "e": 211,
+   "l": "#21 “super bowl 2027”: Beyonce Will Reportedly Perform Alongside Jay-Z At The Super Bowl Halftime Show (Breakfast Club Power 105.1 FM) · 42,541 views",
    "g": "Music",
-   "term": "sex pistols",
-   "title": "Sex Pistols have cancelled concert as Steve Jones rushed to hospital",
-   "channel": "BANG Showbiz",
-   "story": "The Sex Pistols cancelled their Portsmouth show after guitarist Steve Jones was rushed to hospital.",
-   "l": "“sex pistols”: Sex Pistols have cancelled concert as Steve Jones rushed to hospital (BANG Showbiz)"
+   "term": "super bowl 2027",
+   "title": "Beyonce Will Reportedly Perform Alongside Jay-Z At The Super Bowl Halftime Show",
+   "channel": "Breakfast Club Power 105.1 FM",
+   "story": "Beyoncé is reportedly set to join Jay-Z at the Super Bowl halftime show, which could be a family affair."
   },
   {
-   "v": "yjOs3rVrmUE",
-   "s": 218,
-   "e": 268,
-   "g": "Politics",
-   "term": "abelardo de la espriella",
-   "title": "¡VALIENTE! Abelardo de la Espriella rompe relaciones con dictaduras de Cuba y Nicaragua | #ElControl",
-   "channel": "El Control con María Andrea Nieto",
-   "story": "Colombia's new president, Abelardo de la Espriella, broke diplomatic relations with Cuba and Nicaragua and ordered both countries' diplomats to leave. He then shortened the deadline for the Cubans; video titles say 24 hours. Cuba's ambassador left after the ultimatum, and a man described as a Cuban intelligence officer was expelled. The United States applauded the move. Nicaragua hit back and brought up the two countries' border dispute. In Colombia, supporters of former president Petro were angry, and one headline called it an \"infamy.\" Some commentators tie it to US pressure on Cuba, including reports of American troop movements nearby.",
-   "language": "Spanish",
-   "l": "“abelardo de la espriella”: ¡VALIENTE! Abelardo de la Espriella rompe relaciones con dictaduras de Cuba y Nicaragua | #ElControl (El Control con María Andrea Nieto, in Spanish)"
+   "v": "OdyRCvcYy9g",
+   "s": 572,
+   "e": 622,
+   "l": "#22 “muse video 2”: Meta Muse Video 2 Makes The Most Realistic AI Video I’ve Ever Seen (Dan Kieft) · 40,329 views",
+   "g": "Tech",
+   "term": "muse video 2",
+   "title": "Meta Muse Video 2 Makes The Most Realistic AI Video I’ve Ever Seen",
+   "channel": "Dan Kieft",
+   "story": "Meta released Muse Video 2 and Muse Image 2, new AI tools for making images and video."
   },
   {
-   "v": "z7KeEZO7_tQ",
-   "s": 26,
-   "e": 76,
-   "g": "Politics",
-   "term": "daniel ortega",
-   "title": "🚨CAPTURA internacional contra Laureano Ortega Murillo",
-   "channel": "Nicaragua Actual",
-   "story": "Nicaraguans are searching because of growing uncertainty about the health of President Daniel Ortega. Spanish outlets ran pieces on what would follow his death, from days of mourning to the succession, and asked whether power would pass within his family or set off a fight. The headlines treat his death as a possibility, not something that has happened. Videos say he hasn't appeared in public for about a month, and one unverified channel says he is in hospital. Another video reports an international arrest warrant for his son, Laureano Ortega Murillo. \"Family succession\" likely points to his wife and co-president, Rosario Murillo.",
-   "language": "Spanish",
-   "l": "“daniel ortega”: 🚨CAPTURA internacional contra Laureano Ortega Murillo (Nicaragua Actual, in Spanish)"
+   "v": "jEeq23iiYEg",
+   "s": 132,
+   "e": 182,
+   "l": "#23 “denis villeneuve”: Denis Villeneuve says Robert Pattinson was \"absolutely obvious\" JAMES BOND (Josh Horowitz Clips) · 25,206 views",
+   "g": "Movies & TV",
+   "term": "denis villeneuve",
+   "title": "Denis Villeneuve says Robert Pattinson was \"absolutely obvious\" JAMES BOND",
+   "channel": "Josh Horowitz Clips",
+   "story": "Denis Villeneuve said Robert Pattinson was the obvious choice for James Bond in his upcoming 007 film."
   },
   {
-   "v": "O2swyJb_dwc",
-   "s": 116,
-   "e": 166,
-   "g": "Politics",
-   "term": "luiz inácio lula da silva",
-   "title": "MARCO RUBIO MANDOU RECADO: LULA É ILEGÍTIMO",
-   "channel": "LaudelinoRJ",
-   "story": "An Atlas/Bloomberg poll found that disapproval of Brazil's president, Luiz Inácio Lula da Silva, has risen to 50.5 percent, less than a month before he starts his fourth term. Other headlines say rising food prices will shape how voters judge the new term, an Ipsos-Ipec poll ranks health as Brazilians' top priority, and the government says it isn't considering raising the minimum retirement age to 67. Lula was also in the news for criticizing the G20 and refusing to sign its joint statement on climate and wars, and for strengthening ties with China's Xi Jinping. Partisan channels also played up tension with Trump and Marco Rubio.",
-   "language": "Portuguese",
-   "l": "“luiz inácio lula da silva”: MARCO RUBIO MANDOU RECADO: LULA É ILEGÍTIMO (LaudelinoRJ, in Portuguese)"
+   "v": "5pdH4gSUhf4",
+   "s": 2993,
+   "e": 3043,
+   "l": "#24 “s&p 500”: CAN MICRON KEEP TECH SOARING?🚨 Nvidia Surges 10% Leading Rally| Stock Market Live (TraderTV Live) · 24,777 views",
+   "g": "Business",
+   "term": "s&p 500",
+   "title": "CAN MICRON KEEP TECH SOARING?🚨 Nvidia Surges 10% Leading Rally| Stock Market Live",
+   "channel": "TraderTV Live",
+   "story": "Stocks surged and the Nasdaq leapt more than 4 percent as chip stocks led a tech rally."
   },
   {
-   "v": "O-mp8rhzODk",
-   "s": 20,
-   "e": 70,
+   "v": "caa5wXZnJaI",
+   "s": 656,
+   "e": 706,
+   "l": "#25 “digital disruption checklist canada”: How should Canadians prepare for possible AI cyberattacks? | The Current (CBC News) · 21,279 views",
+   "g": "Tech",
+   "term": "digital disruption checklist canada",
+   "title": "How should Canadians prepare for possible AI cyberattacks? | The Current",
+   "channel": "CBC News",
+   "story": "Canada issued an emergency checklist urging households to keep cash, food and supplies on hand as it warns of AI-enabled cyberattacks.",
+   "official": {
+    "url": "https://www.getprepared.gc.ca/",
+    "label": "Official site"
+   }
+  },
+  {
+   "v": "LrLAMSXe3bI",
+   "s": 114,
+   "e": 164,
+   "l": "#26 “show shakira cancelado”: Shakira concert canceled after promoter cites lack of funds (Balanço Geral Itajaí) · 18,861 views",
    "g": "Music",
-   "term": "julio cesar mondragon cantante",
-   "title": "LO EMPUJAN DEL ESCENARIO JULION MONDRAGÓN #grupog #juliomondragon #chesaregrupero",
-   "channel": "Chesare Grupero",
-   "story": "Julio César Mondragón, lead singer of the Mexican band Los Mondragón, was pushed off a stage during a show. Headlines say he suffered fractures and a possible lung injury and was taken to hospital. Some reports say the person responsible was hidden afterward and hasn't been identified. The headlines don't say where or when the concert was or what led to the push. Search interest came mostly from Spanish-speaking fans, and the Mexican regional music commentator Chesare Grupero covered it.",
-   "language": "Spanish",
-   "l": "“julio cesar mondragon cantante”: LO EMPUJAN DEL ESCENARIO JULION MONDRAGÓN #grupog #juliomondragon #chesaregrupero (Chesare Grupero, in Spanish)"
+   "term": "show shakira cancelado",
+   "title": "Shakira concert canceled after promoter cites lack of funds",
+   "channel": "Balanço Geral Itajaí",
+   "story": "Shakira's New Year's Eve beach concert in Balneário Camboriú, a resort city in Santa Catarina, Brazil, has been cancelled. Brazilian headlines say the promoter cited a lack of funds, that city officials called the show unviable after an impasse, and that Shakira's team has left the city. Earlier reports had said the concert was likely to be cancelled before the decision was confirmed. Fans who planned trips around the show are looking for details on refunds. The clip comes from a Brazilian regional TV programme in Portuguese. (The refund detail is inferred from searches, not confirmed by a headline.)"
+  },
+  {
+   "v": "rH8wtQ9c3t0",
+   "s": 0,
+   "e": 50,
+   "l": "#27 “john batiste wsp”: BREAKING: WSP Chief John Batiste dies (KING 5 Seattle) · 16,431 views",
+   "g": "People",
+   "term": "john batiste wsp",
+   "title": "BREAKING: WSP Chief John Batiste dies",
+   "channel": "KING 5 Seattle",
+   "story": "Washington State Patrol Chief John Batiste has died at 72, and the governor ordered flags to half-staff."
+  },
+  {
+   "v": "lE9OzXCVl_g",
+   "s": 927,
+   "e": 977,
+   "l": "#28 “disney plus / doctor who”: Jemma Redgrave on Working with SEVEN Doctors! Plus The War Between, UNIT, The Runaway Bride and more (Doctor Who) · 13,525 views",
+   "g": "Movies & TV",
+   "term": "disney plus / doctor who",
+   "title": "Jemma Redgrave on Working with SEVEN Doctors! Plus The War Between, UNIT, The Runaway Bride and more",
+   "channel": "Doctor Who",
+   "story": "Doctor Who's final Disney+ series has set its release date."
+  },
+  {
+   "v": "MvMguxuCrCE",
+   "s": 190,
+   "e": 240,
+   "l": "#29 “makoto shinkai”: Makoto Shinkai's Window Between Us: Title, Heroine and a Message to Fans (GomAnime) · 11,826 views",
+   "g": "Movies & TV",
+   "term": "makoto shinkai",
+   "title": "Makoto Shinkai's Window Between Us: Title, Heroine and a Message to Fans",
+   "channel": "GomAnime",
+   "story": "Makoto Shinkai revealed his next film, Window Between Us, his first in five years, set for 2027."
+  },
+  {
+   "v": "T--huLYK5bA",
+   "s": 3361,
+   "e": 3411,
+   "l": "#30 “pamela smart”: Turtleboy Updates + A Deadly Affair - Pamela Smart's Attorney, Matt Zernhelt, joins Mel to discuss (Somethings Off) · 11,245 views",
+   "g": "Crime & Law",
+   "term": "pamela smart",
+   "title": "Turtleboy Updates + A Deadly Affair - Pamela Smart's Attorney, Matt Zernhelt, joins Mel to discuss",
+   "channel": "Somethings Off",
+   "story": "Pamela Smart's case is trending again with the Netflix documentary A Deadly Affair, 36 years after she enlisted a 16-year-old student to kill her husband."
+  },
+  {
+   "v": "uKrX9vRRxJE",
+   "s": 0,
+   "e": 50,
+   "l": "#31 “hilary duff”: “Heartbroken” Hilary Duff Forced to Cancel Nashville Jingle Ball Performance (E! News) · 9,073 views",
+   "g": "Music",
+   "term": "hilary duff",
+   "title": "“Heartbroken” Hilary Duff Forced to Cancel Nashville Jingle Ball Performance",
+   "channel": "E! News",
+   "story": "Hilary Duff said she was heartbroken to cancel her Nashville Jingle Ball performance on her doctor's advice."
+  },
+  {
+   "v": "TPH-NrZIExY",
+   "s": 197,
+   "e": 247,
+   "l": "#32 “galaxus / coles supermarkets”: Australians urged to avoid panic buying amid cyber attacks (SBS News) · 9,001 views",
+   "g": "Business",
+   "term": "galaxus / coles supermarkets",
+   "title": "Australians urged to avoid panic buying amid cyber attacks",
+   "channel": "SBS News",
+   "story": "Woolworths' online services are down until New Year after a cyberattack, and rival Coles is boosting supply to avert Christmas shortages."
+  },
+  {
+   "v": "UWzkuTOlHmo",
+   "s": 0,
+   "e": 50,
+   "l": "#33 “tiktok”: TikTok fined more than $2 billion by EU regulators over alleged addictive design (CBS19) · 8,391 views",
+   "g": "Tech",
+   "term": "tiktok",
+   "title": "TikTok fined more than $2 billion by EU regulators over alleged addictive design",
+   "channel": "CBS19",
+   "story": "The EU fined TikTok a record $2 billion over what regulators call addictive design, including infinite scroll."
+  },
+  {
+   "v": "w-kM1Jyfulw",
+   "s": 265,
+   "e": 315,
+   "l": "#34 “khloé kardashian”: Kris Jenner Stopped Paying For The Kardashian Christmas Eve Party - Who Pays Now (KarTEAshians) · 7,413 views",
+   "g": "People",
+   "term": "khloé kardashian",
+   "title": "Kris Jenner Stopped Paying For The Kardashian Christmas Eve Party - Who Pays Now",
+   "channel": "KarTEAshians",
+   "story": "Khloé Kardashian revealed who pays for the family's Christmas Eve party."
+  },
+  {
+   "v": "3Cvnk1X2XNY",
+   "s": 380,
+   "e": 430,
+   "l": "#35 “umaine”: UMaine bomb threat update: Device resembled dynamite (NEWS CENTER Maine) · 4,115 views",
+   "g": "Crime & Law",
+   "term": "umaine",
+   "title": "UMaine bomb threat update: Device resembled dynamite",
+   "channel": "NEWS CENTER Maine",
+   "story": "A device resembling dynamite found at the University of Maine closed the campus and postponed exams before officials said it was no longer a threat."
+  },
+  {
+   "v": "P3MB8mxq1IA",
+   "s": 1494,
+   "e": 1544,
+   "l": "#36 “court”: The Defamation Case Involving E. Jean Carroll (The Dispatch) · 3,766 views",
+   "g": "Crime & Law",
+   "term": "court",
+   "title": "The Defamation Case Involving E. Jean Carroll",
+   "channel": "The Dispatch",
+   "story": "The U.S. Supreme Court agreed to review the E. Jean Carroll defamation judgment against Trump."
+  },
+  {
+   "v": "tRSXLsdKjg0",
+   "s": 1409,
+   "e": 1459,
+   "l": "#37 “steven spielberg”: Hook: Never, Never Ending (Sony Pics at Home and 2 more) · 3,761 views",
+   "g": "Movies & TV",
+   "term": "steven spielberg",
+   "title": "Hook: Never, Never Ending",
+   "channel": "Sony Pics at Home and 2 more",
+   "story": "Steven Spielberg's Hook is back in the spotlight at 35, with a new retrospective as Spielberg turns 80."
+  },
+  {
+   "v": "PqzSoeq6ckY",
+   "s": 482,
+   "e": 532,
+   "l": "#38 “thailand tourist fee”: BREAKING: No More FREE Entry to Thailand in 2027?! (Evan Eh! 🇨🇦) · 3,379 views",
+   "g": "World",
+   "term": "thailand tourist fee",
+   "title": "BREAKING: No More FREE Entry to Thailand in 2027?!",
+   "channel": "Evan Eh! 🇨🇦",
+   "story": "Thailand is defending a new 450-baht entry fee for foreign tourists amid fears for tourism."
+  },
+  {
+   "v": "TKsiCnTZ44g",
+   "s": 2422,
+   "e": 2472,
+   "l": "#39 “nike aktie”: Micron Earnings LIVE 🚨 NKE Results! HBM4, AI Memory Demand & MU Stock Reaction Tonight | BB Dec 17 (Trade The Pool) · 3,263 views",
+   "g": "Business",
+   "term": "nike aktie",
+   "title": "Micron Earnings LIVE 🚨 NKE Results! HBM4, AI Memory Demand & MU Stock Reaction Tonight | BB Dec 17",
+   "channel": "Trade The Pool",
+   "story": "Nike's quarterly numbers missed expectations."
+  },
+  {
+   "v": "c8WrqULCVRo",
+   "s": 709,
+   "e": 759,
+   "l": "#40 “fraudulent security clearances scheme charges”: Press Conference on Charges in Security Clearance Scheme (USAO District of Columbia) · 2,775 views",
+   "g": "Crime & Law",
+   "term": "fraudulent security clearances scheme charges",
+   "title": "Press Conference on Charges in Security Clearance Scheme",
+   "channel": "USAO District of Columbia",
+   "story": "Five people were charged in a scheme to sell access to Secret and Top Secret U.S. national security clearances, announced by U.S. Attorney Jeanine Pirro.",
+   "official": {
+    "url": "https://www.justice.gov/usao-dc",
+    "label": "Official site"
+   }
+  },
+  {
+   "v": "fmkoXIDrAW4",
+   "s": 0,
+   "e": 50,
+   "l": "#41 “richard glossip”: Judge rules Richard Glossip will not spend another day in prison (KOCO 5 News) · 2,657 views",
+   "g": "Crime & Law",
+   "term": "richard glossip",
+   "title": "Judge rules Richard Glossip will not spend another day in prison",
+   "channel": "KOCO 5 News",
+   "story": "Former Oklahoma death-row inmate Richard Glossip was sentenced to time served plus probation and will not return to prison."
+  },
+  {
+   "v": "0pOprD_U20E",
+   "s": 0,
+   "e": 50,
+   "l": "#42 “cnn cuba”: US considers sending hundreds of troops to Guantanamo Bay amid Cuba tensions (CBS19) · 1,905 views",
+   "g": "World",
+   "term": "cnn cuba",
+   "title": "US considers sending hundreds of troops to Guantanamo Bay amid Cuba tensions",
+   "channel": "CBS19",
+   "story": "Sources say high-level military planning is underway for a possible U.S. operation in Cuba, with hundreds of troops headed to Guantanamo Bay."
+  },
+  {
+   "v": "PDvDeOf6wDw",
+   "s": 172,
+   "e": 222,
+   "l": "#43 “ai mode / google”: POLICY REVERSAL: Google LETS schools disable AI in search after FTC settlement (Fox Business Clips) · 1,426 views",
+   "g": "Tech",
+   "term": "ai mode / google",
+   "title": "POLICY REVERSAL: Google LETS schools disable AI in search after FTC settlement",
+   "channel": "Fox Business Clips",
+   "story": "Google agreed to pay a record $1 billion over pushing AI tools on children and schools, and will let schools switch off AI in search."
+  },
+  {
+   "v": "gJJIPtdIG2E",
+   "s": 0,
+   "e": 50,
+   "l": "#44 “nigeria electricity grid collapse”: Nigeria electricity grids fails twice in two days (DW Africa) · 1,325 views",
+   "g": "World",
+   "term": "nigeria electricity grid collapse",
+   "title": "Nigeria electricity grids fails twice in two days",
+   "channel": "DW Africa",
+   "story": "Nigeria's national power grid collapsed twice in 24 hours, leaving much of the country in a blackout."
+  },
+  {
+   "v": "oY5uo14kivY",
+   "s": 1899,
+   "e": 1949,
+   "l": "#45 “fortnite item shop”: Winterfest Update & MrBeast is back! - In Depth Fortnite & Item Shop Review w/ QUANTUM CAMPER 12-16 (Quantum Camper) · 1,301 views",
+   "g": "Games",
+   "term": "fortnite item shop",
+   "title": "Winterfest Update & MrBeast is back! - In Depth Fortnite & Item Shop Review w/ QUANTUM CAMPER 12-16",
+   "channel": "Quantum Camper",
+   "story": "MrBeast is back in the Fortnite Item Shop for the first time in 918 days, alongside the Winterfest update."
+  },
+  {
+   "v": "EiOHaf-F3Fg",
+   "s": 0,
+   "e": 50,
+   "l": "#46 “michael durrell”: Michael Durrell, 'Beverly Hills, 90210' Actor, Dead at 87 (Entertainment Tonight) · 1,286 views",
+   "g": "People",
+   "term": "michael durrell",
+   "title": "Michael Durrell, 'Beverly Hills, 90210' Actor, Dead at 87",
+   "channel": "Entertainment Tonight",
+   "story": "Michael Durrell, who played Dr. John Martin on Beverly Hills, 90210, has died at 87."
+  },
+  {
+   "v": "VafvdhTqlVc",
+   "s": 0,
+   "e": 28,
+   "l": "#47 “weather / cmp power outages”: Snowstorm knocks out power for nearly 25K Mainers (NEWS CENTER Maine) · 824 views",
+   "g": "Weather",
+   "term": "weather / cmp power outages",
+   "title": "Snowstorm knocks out power for nearly 25K Mainers",
+   "channel": "NEWS CENTER Maine",
+   "story": "A winter storm knocked out power for tens of thousands in Maine and New Hampshire, and Central Maine Power says restoring it will take days."
+  },
+  {
+   "v": "SyxpEzro3Po",
+   "s": 0,
+   "e": 50,
+   "l": "#48 “roblox replay”: How To Get Your ROBLOX REPLAY 2026! (Full Guide) (Gaming Dan) · 752 views",
+   "g": "Games",
+   "term": "roblox replay",
+   "title": "How To Get Your ROBLOX REPLAY 2026! (Full Guide)",
+   "channel": "Gaming Dan",
+   "story": "Roblox launched Roblox Replay 2026, a year-in-review of what players searched, wore and watched."
+  },
+  {
+   "v": "vhAwHUnhFzU",
+   "s": 0,
+   "e": 50,
+   "l": "#49 “tmobile outage”: T-Mobile Outage Hits Thousands?! SOS Mode, Home Internet Down! (Sneed Mobile Tech) · 247 views",
+   "g": "Tech",
+   "term": "tmobile outage",
+   "title": "T-Mobile Outage Hits Thousands?! SOS Mode, Home Internet Down!",
+   "channel": "Sneed Mobile Tech",
+   "story": "T-Mobile went down for many users around Washington, D.C., leaving phones stuck in SOS mode."
+  },
+  {
+   "v": "dsz2m_l3MZE",
+   "s": 0,
+   "e": 16,
+   "l": "#50 “1p veg”: Christmas Veg Deals By Store #lidl #aldi #vegetables (The Budgeting Begum) · 56 views",
+   "g": "Lifestyle",
+   "term": "1p veg",
+   "title": "Christmas Veg Deals By Store #lidl #aldi #vegetables",
+   "channel": "The Budgeting Begum",
+   "story": "Aldi, Lidl and Morrisons cut Christmas vegetables to just 1p in a supermarket price war."
   }
  ]
 }
