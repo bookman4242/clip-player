@@ -299,7 +299,8 @@ $("stshare").onclick=async()=>{const t=starText();if(navigator.share){try{await 
 $("stcopy").onclick=()=>copyText(starText(),$("stcopy"));
 $("bl").addEventListener("click",e=>e.stopPropagation());
 $("stclear").onclick=()=>{if(!confirm("Clear all stars in this list?"))return;STARS.clear();try{localStorage.removeItem(SKEY)}catch(e){}drawStars()};
-/* swipe layer: pointer events plus a touch-event fallback (older iOS / in-app viewers); whichever fires first wins */
+/* swipe layer: pointer events plus a touch-event fallback (older iOS / in-app viewers); whichever fires first wins.
+   Mouse and pen capture the pad on press, so a drag released outside the short pad still ends here. */
 let sx=0,sy=0,st=0,down=false,lastG=0;const T=$("touch");
 function gStart(x,y){down=true;sx=x;sy=y;st=Date.now()}
 function gEnd(x,y){if(!down)return;down=false;const now=Date.now();if(now-lastG<350)return;lastG=now;
@@ -310,7 +311,7 @@ T.addEventListener("touchstart",e=>{const p=e.changedTouches[0];gStart(p.clientX
 T.addEventListener("touchmove",e=>{e.preventDefault()},{passive:false});
 T.addEventListener("touchend",e=>{e.preventDefault();const p=e.changedTouches[0];gEnd(p.clientX,p.clientY)},{passive:false});
 T.addEventListener("touchcancel",()=>{down=false});
-T.addEventListener("pointerdown",e=>{if(e.pointerType==="touch")return;gStart(e.clientX,e.clientY)});
+T.addEventListener("pointerdown",e=>{if(e.pointerType==="touch")return;try{T.setPointerCapture(e.pointerId)}catch(_){}gStart(e.clientX,e.clientY)});
 T.addEventListener("pointerup",e=>{if(e.pointerType==="touch")return;gEnd(e.clientX,e.clientY)});
 T.addEventListener("pointercancel",()=>{down=false});
 T.addEventListener("dblclick",()=>isFs()?exitFs():enterFs());
